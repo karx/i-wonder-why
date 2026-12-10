@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Who owns the world's ports? · I wonder why, episode 01 · kaaro</title>
+  <meta name="description" content="Why there are 417 or 17,305 ports depending on who's counting, why China runs six of the eight busiest with only 68 indexed harbours, why ships stutter on tracking maps while planes glide, and why containers don't snap together like LEGO.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="kaaro">
+  <link rel="canonical" href="https://karx.github.io/i-wonder-why/ports/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="I wonder why · kaaro">
+  <meta property="og:title" content="I wonder why… who owns the world's ports?">
+  <meta property="og:description" content="417 or 17,305 ports? Sovereign dirt, corporate cranes, a 237-nautical-mile radio horizon, and steel boxes that don't snap like LEGO. Seven things to poke.">
+  <meta property="og:url" content="https://karx.github.io/i-wonder-why/ports/">
+  <meta property="og:image" content="https://karx.github.io/i-wonder-why/assets/og/ep01-ports.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Black poster headed “I wonder why… who owns the world's ports?” with four port counts, 417, 2,065, 3,805 and 17,305, and a stack of coloured containers.">
+  <meta property="article:author" content="kaaro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I wonder why… who owns the world's ports?">
+  <meta name="twitter:description" content="417 or 17,305 ports? Sovereign dirt, corporate cranes, radio horizons and steel boxes that don't snap like LEGO.">
+  <meta name="twitter:image" content="https://karx.github.io/i-wonder-why/assets/og/ep01-ports.png">
+  <meta name="twitter:image:alt" content="Poster: I wonder why… who owns the world's ports?">
+
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/story.css">
+  <script type="module" src="../js/ep01.js"></script>
+</head>
+<body>
+  <a class="k-skip" href="#story">Skip to the story</a>
+
+  <header class="tb">
+    <a class="tb__brand" href="../"><span class="tb__kaaro">kaaro</span><span class="tb__slash" aria-hidden="true">/</span><span>i wonder why</span><span class="k-sr">, series home</span></a>
+    <span class="tb__ep k-mono" aria-hidden="true">EP 01 · PORTS</span>
+    <nav class="tb__nav" aria-label="Questions in this episode">
+      <a href="#count">Count</a><a href="#muscle">Muscle</a><a href="#owners">Owners</a><a href="#radio">Radio</a><a href="#lego">LEGO</a><a href="#stack">Stack</a><a href="#acme">ACME</a><a href="#sources">Sources</a>
+    </nav>
+    <div class="tb__progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
+
+  <main id="story">
+    <article>
+      <header class="hero" id="top">
+        <p class="k-eyebrow hero__eyebrow">I wonder why <span aria-hidden="true">·</span> Episode 01</p>
+        <h1 class="hero__title">Who owns the world&rsquo;s <span class="hero__hl">ports</span>?</h1>
+        <p class="hero__dek">And why do ships stutter across tracking maps while planes glide? And do shipping containers really stack like LEGO? A curious scroll through sovereign dirt, corporate cranes, radio horizons and eight steel corner blocks.</p>
+        <p class="hero__byline k-mono">by <a href="https://github.com/karx">kaaro</a> <span aria-hidden="true">·</span> <span id="readtime">14 min read</span> <span aria-hidden="true">·</span> <time datetime="2026-12">December 2026</time> <span aria-hidden="true">·</span> 7 things to poke</p>
+        <div class="hero__stack" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <aside class="tldr" aria-labelledby="tldr-h">
+          <h2 class="k-eyebrow" id="tldr-h">The short version</h2>
+          <ul>
+            <li><strong>Countries own the dirt; companies run the cranes.</strong> 19 global terminal operators handled 49.9% of the world&rsquo;s container traffic in 2025.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a><span aria-hidden="true">,</span><a href="#ref-8"><span class="k-sr">source </span>8</a></sup></li>
+            <li><strong>Ships lag planes because of the Earth, not the app.</strong> A rooftop antenna hears an airliner about 237 nautical miles out;<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> a ship drops behind the curve after 15&ndash;30.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></li>
+            <li><strong>Containers don&rsquo;t snap.</strong> Nearly all the weight goes down four corner posts into eight steel castings, held by twistlocks and lashing rods.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></li>
+          </ul>
+        </aside>
+      </header>
+
+      <!-- 1 ─────────────────────────────────────────────── -->
+      <section class="q" id="count" aria-labelledby="count-h">
+        <p class="q__num k-mono" aria-hidden="true">01</p>
+        <h2 class="q__title" id="count-h"><span class="q__iw">I wonder why</span> nobody can agree how many ports there are</h2>
+        <div class="prose">
+          <p>Ask &ldquo;how many ports does the world have?&rdquo; and you can be handed 417, 2,065, 3,805 or 17,305 and be told the truth every time. There is no universal size cutoff that separates a deepwater megaport from a coastal jetty, so every count is really a definition wearing a number.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a><span aria-hidden="true">,</span><a href="#ref-2"><span class="k-sr">source </span>2</a><span aria-hidden="true">,</span><a href="#ref-3"><span class="k-sr">source </span>3</a><span aria-hidden="true">,</span><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-5"><span class="k-sr">source </span>5</a></sup></p>
+          <p>The U.S. National Geospatial-Intelligence Agency&rsquo;s World Port Index, the reference sailors and navies use, lists 3,805 to 3,807 ports, shipping facilities and oil terminals in 195 countries and territories, depending on the edition.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a><span aria-hidden="true">,</span><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> Keep only the harbours it classes as physically &ldquo;large&rdquo; or &ldquo;medium&rdquo; and one widely used list shrinks to 417.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> Count the ports that actually move trade and the IMF&rsquo;s PortWatch tracks 2,065 across 180 countries, which together carry 99% of seaborne trade, roughly $14&nbsp;trillion a year.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup> Merge every local harbour list in commercial freight directories and you pass 17,305.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-count" aria-labelledby="fig-count-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 1 of 7</p>
+            <h3 class="fig__title" id="fig-count-h">Pick a definition, get a different planet</h3>
+          </div>
+          <fieldset class="seg" id="count-defs">
+            <legend class="k-sr">What counts as a port?</legend>
+            <label><input type="radio" name="count" value="417" checked><span>Large or medium harbours</span></label>
+            <label><input type="radio" name="count" value="2065"><span>Ports that carry trade</span></label>
+            <label><input type="radio" name="count" value="3805"><span>Every indexed port</span></label>
+            <label><input type="radio" name="count" value="17305"><span>Every directory listing</span></label>
+          </fieldset>
+          <div class="count__out">
+            <p class="count__big k-data" id="count-big" aria-hidden="true">417</p>
+            <p class="count__what" id="count-what" aria-live="polite"></p>
+          </div>
+          <canvas class="count__dots" id="count-dots" width="960" height="300" role="img" aria-label="Dot grid: each square is 10 ports. It redraws for the definition you pick."></canvas>
+          <figcaption class="fig__cap">Each square is 10 ports. Sources: NGA World Port Index via <sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a><span aria-hidden="true">,</span><a href="#ref-2"><span class="k-sr">source </span>2</a><span aria-hidden="true">,</span><a href="#ref-3"><span class="k-sr">source </span>3</a></sup>; IMF PortWatch<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup>; Shiportrade directory<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup>.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <p class="aside"><span class="k-eyebrow">Plot twist</span> The World Port Index size code describes the harbour, not the traffic. So Ningbo&ndash;Zhoushan, the world&rsquo;s number three container port by 2025 throughput, is classed &ldquo;small,&rdquo; and Dubai&rsquo;s Jebel Ali isn&rsquo;t in the edition at all.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a><span aria-hidden="true">,</span><a href="#ref-6"><span class="k-sr">source </span>6</a></sup></p>
+          <p>At the far end, the UN&rsquo;s UN/LOCODE standard lists over 103,034 trade locations in 249 countries and territories, though that includes inland rail hubs and dry ports.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+      </section>
+
+      <!-- 2 ─────────────────────────────────────────────── -->
+      <section class="q" id="muscle" aria-labelledby="muscle-h">
+        <p class="q__num k-mono" aria-hidden="true">02</p>
+        <h2 class="q__title" id="muscle-h"><span class="q__iw">I wonder why</span> the country with the most ports isn&rsquo;t the port superpower</h2>
+        <div class="prose">
+          <p>Coastline geometry pads the tallies. Long, jagged, island-dotted coasts collect small harbours: the United States has 662 indexed ports, but only 9.2% are medium or large. Canada has 295 (6.1%) and Norway 143 (7.7%). Countries that pour concrete in fewer, deeper places look the opposite: Spain 34.0% of 50, France 25.4% of 71, and China 23.5% of just 68.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>Then count boxes instead of harbours. In 2024, China moved 299.7 million TEU (twenty-foot containers), about five times the 59.71 million of the second-placed United States.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> In 2025, six of the world&rsquo;s eight busiest container ports were Chinese, led by Shanghai at 55.10 million TEU.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-muscle" aria-labelledby="fig-muscle-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 2 of 7</p>
+            <h3 class="fig__title" id="fig-muscle-h">Count vs muscle: United States and China</h3>
+          </div>
+          <fieldset class="seg" id="muscle-metric">
+            <legend class="k-sr">Measure by</legend>
+            <label><input type="radio" name="muscle" value="harbours" checked><span>Harbours indexed</span></label>
+            <label><input type="radio" name="muscle" value="share"><span>Share medium or large</span></label>
+            <label><input type="radio" name="muscle" value="teu"><span>Boxes moved, 2024</span></label>
+            <label><input type="radio" name="muscle" value="top8"><span>Top-8 ports, 2025</span></label>
+          </fieldset>
+          <div class="bars" id="muscle-bars">
+            <div class="bar"><span class="bar__name">United States</span><span class="bar__track"><span class="bar__fill" data-c="us"></span></span><span class="bar__val k-data" data-c="us"></span></div>
+            <div class="bar"><span class="bar__name">China</span><span class="bar__track"><span class="bar__fill" data-c="cn"></span></span><span class="bar__val k-data" data-c="cn"></span></div>
+          </div>
+          <p class="fig__verdict" id="muscle-verdict" aria-live="polite"></p>
+          <ol class="top8" id="top8" aria-label="Eight busiest container ports in 2025, by million TEU">
+            <li data-cn><span>Shanghai</span><b>55.10</b></li>
+            <li><span>Singapore</span><b>44.70</b></li>
+            <li data-cn><span>Ningbo&ndash;Zhoushan</span><b>43.90</b></li>
+            <li data-cn><span>Shenzhen</span><b>35.40</b></li>
+            <li data-cn><span>Qingdao</span><b>32.90</b></li>
+            <li data-cn><span>Guangzhou</span><b>28.10</b></li>
+            <li><span>Busan</span><b>24.90</b></li>
+            <li data-cn><span>Tianjin</span><b>24.0</b></li>
+          </ol>
+          <figcaption class="fig__cap">Harbour counts and shares: a November 2026 spatial analysis of the World Port Index, as quoted in the research file.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> TEU: UNCTAD/World Bank 2024, as quoted.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> Top eight: CargoCompass 2025 throughput, million TEU; Chinese ports highlighted.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup></figcaption>
+        </figure>
+      </section>
+
+      <!-- 3 ─────────────────────────────────────────────── -->
+      <section class="q" id="owners" aria-labelledby="owners-h">
+        <p class="q__num k-mono" aria-hidden="true">03</p>
+        <h2 class="q__title" id="owners-h"><span class="q__iw">I wonder why</span> governments own the dirt but not the cranes</h2>
+        <div class="prose">
+          <p>&ldquo;Owning&rdquo; a port turns out to be a stack of separate things. The World Bank&rsquo;s Port Reform Toolkit sorts ports into five management models, from a ministry that owns and runs everything to a fully private port with a regulator watching.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> The most common is the <em>landlord port</em>: a public authority keeps the land, quay walls and approach channels, and leases terminals to private operators on long concessions. The tenant brings the cranes.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-owners" aria-labelledby="fig-owners-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 3 of 7</p>
+            <h3 class="fig__title" id="fig-owners-h">Who owns which layer of a port?</h3>
+          </div>
+          <fieldset class="seg seg--5" id="owner-model">
+            <legend class="k-sr">Port management model</legend>
+            <label><input type="radio" name="model" value="public"><span>Public service</span></label>
+            <label><input type="radio" name="model" value="tool"><span>Tool</span></label>
+            <label><input type="radio" name="model" value="landlord" checked><span>Landlord</span></label>
+            <label><input type="radio" name="model" value="corp"><span>Corporatized</span></label>
+            <label><input type="radio" name="model" value="private"><span>Private</span></label>
+          </fieldset>
+          <div class="port">
+            <svg class="port__svg" id="port-svg" viewBox="0 0 640 300" aria-hidden="true" focusable="false">
+              <rect x="0" y="0" width="640" height="300" fill="#000"/>
+              <!-- water + channel -->
+              <g data-layer="quay"><rect x="0" y="210" width="300" height="90" class="ly"/><path d="M0 238 Q40 232 80 238 T160 238 T240 238 T300 238" class="ly-line"/><text x="16" y="285" class="ly-t">channel</text></g>
+              <!-- land -->
+              <g data-layer="land"><rect x="300" y="200" width="340" height="100" class="ly"/><text x="520" y="285" class="ly-t">land</text></g>
+              <!-- quay wall -->
+              <g data-layer="quay"><rect x="292" y="196" width="16" height="104" class="ly"/><text x="316" y="285" class="ly-t">quay</text></g>
+              <!-- crane -->
+              <g data-layer="cranes"><path d="M330 196 L330 70 L350 70 L350 196 M380 196 L380 70 L400 70 L400 196 M210 60 L470 60 L470 76 L210 76 Z M330 120 L400 120" class="ly-stroke"/><rect x="250" y="76" width="12" height="40" class="ly"/><text x="420" y="54" class="ly-t">cranes</text></g>
+              <!-- ship -->
+              <g><path d="M60 196 L270 196 L255 222 L80 222 Z" fill="#101008" stroke="#3a3a14"/><rect x="90" y="176" width="40" height="20" fill="#2a2a10"/><rect x="132" y="176" width="40" height="20" fill="#2a2a10"/><rect x="174" y="176" width="40" height="20" fill="#2a2a10"/><rect x="132" y="156" width="40" height="20" fill="#2a2a10"/></g>
+              <!-- handling: workers + trucks -->
+              <g data-layer="handling"><rect x="440" y="168" width="70" height="28" class="ly"/><rect x="530" y="150" width="20" height="46" class="ly"/><circle cx="540" cy="140" r="9" class="ly"/><rect x="566" y="150" width="20" height="46" class="ly"/><circle cx="576" cy="140" r="9" class="ly"/><text x="440" y="160" class="ly-t">handling</text></g>
+            </svg>
+            <table class="owners" aria-describedby="owner-note">
+              <caption class="k-sr">Who owns each layer in the selected model</caption>
+              <thead><tr><th scope="col">Layer</th><th scope="col">Owned or run by</th></tr></thead>
+              <tbody id="owner-rows">
+                <tr data-layer="land"><th scope="row">Land</th><td></td></tr>
+                <tr data-layer="quay"><th scope="row">Quay walls &amp; channels</th><td></td></tr>
+                <tr data-layer="cranes"><th scope="row">Cranes &amp; terminal equipment</th><td></td></tr>
+                <tr data-layer="handling"><th scope="row">Cargo handling &amp; workforce</th><td></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fig__verdict" id="owner-note" aria-live="polite"></p>
+          <figcaption class="fig__cap">Cyan with a solid fill = public. Amber with stripes = private. Models from the World Bank Port Reform Toolkit, via The Geography of Transport Systems.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></figcaption>
+        </figure>
+
+        <div class="prose">
+          <p>So who holds the keys to the quays? Mostly a club. Drewry counts 19 global terminal operators, and in 2025 they handled 49.9% of a 994-million-TEU world market, up from 48.8% in 2024.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a><span aria-hidden="true">,</span><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> More and more of them belong to the shipping lines themselves, which want guaranteed berths for their megaships.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+
+        <figure class="fig fig--quiet" aria-labelledby="gto-h">
+          <h3 class="fig__title" id="gto-h">The world&rsquo;s container traffic, in 100 squares</h3>
+          <div class="waffle" role="img" aria-label="100 squares; 50 are amber for the 19 global terminal operators' 49.9% share, 50 are dim for everyone else."><span class="waffle__grid" id="waffle"></span></div>
+          <p class="fig__cap"><span class="k-data">49.9%</span> handled by 19 operators in 2025, rounded here to 50 squares.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a><span aria-hidden="true">,</span><a href="#ref-8"><span class="k-sr">source </span>8</a></sup></p>
+        </figure>
+
+        <div class="prose">
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="gto-tab-cap">
+            <table class="data">
+              <caption id="gto-tab-cap">The big terminal operators, as of late 2026<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></caption>
+              <thead><tr><th scope="col">Operator</th><th scope="col">Base</th><th scope="col">Throughput, as reported</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">PSA International</th><td>Singapore</td><td>69.9M TEU equity-adjusted (2025); 105M gross (FY2025)</td></tr>
+                <tr><th scope="row">COSCO Shipping Ports</th><td>Shanghai / Hong Kong</td><td>~54M equity-adjusted (2024)</td></tr>
+                <tr><th scope="row">China Merchants Ports</th><td>China</td><td>~51M equity-adjusted (2024)</td></tr>
+                <tr><th scope="row">DP World</th><td>Dubai</td><td>~110M gross (2024)</td></tr>
+                <tr><th scope="row">Hutchison Ports</th><td>Hong Kong</td><td>~90M gross (2025)</td></tr>
+                <tr><th scope="row">APM Terminals (Maersk)</th><td>The Hague</td><td>~45M equity-adjusted (2024)</td></tr>
+                <tr><th scope="row">CMA CGM Terminal Link</th><td>Marseille</td><td>&gt;30M capacity (end 2025)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Read the fine print.</strong> &ldquo;Equity-adjusted&rdquo; credits an operator only with its ownership share of each joint venture; &ldquo;gross&rdquo; counts 100% of every terminal it touches. That&rsquo;s how PSA leads one league table while DP World posts the bigger gross number. The rows above also mix years, so don&rsquo;t rank them against each other.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>Because a concession is leverage, ports became a geopolitical chessboard. In March 2025, CK Hutchison agreed in principle to sell stakes in 43&ndash;45 ports across 23 countries, including two at the Panama Canal, to a group led by BlackRock and MSC&rsquo;s TiL for $22.8&ndash;23&nbsp;billion. By late 2026 the deal had stalled under antitrust and political pressure.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> Countries own the coastline; competition watchdogs referee who gets the keys.</p>
+        </div>
+      </section>
+
+      <!-- 4 ─────────────────────────────────────────────── -->
+      <section class="q" id="radio" aria-labelledby="radio-h">
+        <p class="q__num k-mono" aria-hidden="true">04</p>
+        <h2 class="q__title" id="radio-h"><span class="q__iw">I wonder why</span> ships stutter on the map while planes glide</h2>
+        <div class="prose">
+          <p>It&rsquo;s tempting to blame lazy apps. But flight and ship trackers are built the same way: volunteer armies of rooftop radio receivers, paid in ad-free subscriptions. Flightradar24 passed 50,000 community-hosted ADS-B receivers in October 2025.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> MarineTraffic gives an Essential plan to hosts whose AIS station stays up more than 40% of the time,<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup> and its owner Kpler now advertises more than 13,000 AIS receivers on coasts, at sea and in space.<sup class="fn"><a href="#ref-18"><span class="k-sr">source </span>18</a><span aria-hidden="true">,</span><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> The free map pulls in the curious; the money comes from selling feeds and history to traders, insurers and compliance teams.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>The difference is altitude. Both systems use radio that travels in straight lines, so what a receiver can hear is set mostly by the curve of the Earth.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a><span aria-hidden="true">,</span><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> Drag the heights and see.</p>
+        </div>
+
+        <figure class="fig" id="fig-horizon" aria-labelledby="fig-horizon-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 4 of 7</p>
+            <h3 class="fig__title" id="fig-horizon-h">The radio horizon: why altitude beats everything</h3>
+          </div>
+          <div class="presets" role="group" aria-label="Presets">
+            <button class="k-btn" type="button" data-preset="plane" aria-pressed="true">Airliner, 35,000 ft</button>
+            <button class="k-btn" type="button" data-preset="ship" aria-pressed="false">Ship, antenna 30 m up</button>
+            <button class="k-btn" type="button" data-preset="boat" aria-pressed="false">Small boat, 4 m</button>
+          </div>
+          <svg class="hz" id="hz" viewBox="0 0 800 320" aria-hidden="true" focusable="false"></svg>
+          <div class="ctrls">
+            <label class="ctrl"><span class="ctrl__l">Receiver antenna</span><input type="range" id="hz-rx" min="1" max="100" step="0.1" value="9.1" aria-describedby="hz-rx-v"><output id="hz-rx-v" class="k-data" for="hz-rx">9 m</output></label>
+            <label class="ctrl"><span class="ctrl__l">Transmitter height</span><input type="range" id="hz-tx" min="0" max="1000" step="1" value="1000" aria-describedby="hz-tx-v"><output id="hz-tx-v" class="k-data" for="hz-tx"></output></label>
+            <label class="ctrl"><span class="ctrl__l">Distance to target</span><input type="range" id="hz-d" min="0" max="1000" step="1" value="500" aria-describedby="hz-d-v"><output id="hz-d-v" class="k-data" for="hz-d"></output></label>
+          </div>
+          <p class="hz__read" id="hz-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">Range &asymp; 4.12&nbsp;km &times; (&radic;h<sub>1</sub> + &radic;h<sub>2</sub>), heights in metres, using the usual four-thirds-Earth allowance for radio bending.<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> AIS rule of thumb: 2.2&nbsp;nautical miles &times; &radic;height in metres, per antenna.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup> The diagram rescales to fit; heights are exaggerated against distance.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <p>So a 30-foot (9&nbsp;m) rooftop antenna hears an airliner at 35,000 feet out to about 237 nautical miles, and nearly all of that comes from the plane&rsquo;s height.<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> A well-sited shore receiver typically hears ships out to 20&ndash;30 nautical miles.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup> Past that, no amount of transmit power bends VHF around the planet.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup> Mid-ocean tracking falls to satellites, which apps keep behind paid tiers.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>Satellites have their own problem. AIS shares two radio channels, each sliced into 2,250 time slots a minute, 26.66 milliseconds each. Nearby ships pick free slots and announce which they&rsquo;ll take next, so they never talk over each other.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup> A satellite, though, hears many of those neighbourhoods at once, and they don&rsquo;t coordinate with each other. Which is why satellite AIS works <em>worst</em> exactly where traffic is heaviest, like the Singapore Strait or the Dover Strait.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-slots" aria-labelledby="fig-slots-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 5 of 7 <span class="k-tag">toy model</span></p>
+            <h3 class="fig__title" id="fig-slots-h">One minute of AIS, as a satellite hears it</h3>
+          </div>
+          <div class="ctrls">
+            <label class="ctrl"><span class="ctrl__l">Ship clusters in view</span><input type="range" id="sl-n" min="1" max="24" step="1" value="1"><output id="sl-n-v" class="k-data" for="sl-n">1</output></label>
+            <label class="ctrl"><span class="ctrl__l">Ships per cluster</span><input type="range" id="sl-k" min="10" max="120" step="10" value="60"><output id="sl-k-v" class="k-data" for="sl-k">60</output></label>
+          </div>
+          <canvas class="slots" id="slots" width="900" height="405" role="img" aria-label="Grid of 2,250 time slots. Green slots carry one report; red slots carry two or more that collide."></canvas>
+          <p class="fig__verdict" id="sl-read" aria-live="polite"></p>
+          <div class="fig__row"><button class="k-btn" type="button" id="sl-shuffle">Reshuffle</button></div>
+          <figcaption class="fig__cap">Toy model, not measured data. Each ship sends 6 reports a minute (every 10 seconds, the slowest under-way rate for Class A); ships inside a cluster never collide; clusters pick slots independently. Slot count from Big Ocean Data.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup></figcaption>
+        </figure>
+
+        <div class="prose">
+          <p>And AIS was built for collision avoidance between honest neighbours: no authentication, no encryption, no verification. It can be spoofed.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup> Kpler counted 261 vessels spoofing AIS between January 2024 and July 2025 before they were sanctioned.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>The upside of a standard: filtering out yachts is two checkboxes. Every ship broadcasts a two-digit type code.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+
+        <figure class="fig fig--quiet" id="fig-type" aria-labelledby="fig-type-h">
+          <h3 class="fig__title" id="fig-type-h">Decode an AIS ship type</h3>
+          <div class="type">
+            <label class="ctrl ctrl--num"><span class="ctrl__l">Type code (0&ndash;99)</span><input type="number" id="ty-in" min="0" max="99" value="74" inputmode="numeric"></label>
+            <p class="type__out" id="ty-out" aria-live="polite"></p>
+          </div>
+          <div class="chips" role="group" aria-label="Try a code">
+            <button type="button" class="k-btn" data-code="70">70</button><button type="button" class="k-btn" data-code="80">80</button><button type="button" class="k-btn" data-code="60">60</button><button type="button" class="k-btn" data-code="30">30</button><button type="button" class="k-btn" data-code="35">35</button><button type="button" class="k-btn" data-code="36">36</button><button type="button" class="k-btn" data-code="37">37</button>
+          </div>
+          <p class="fig__cap">Codes as listed in the research file: 70&ndash;79 cargo (71&ndash;74 hazardous), 80&ndash;89 tankers, 60&ndash;69 passenger, 30 fishing, 35 military, 36 sailing, 37 pleasure.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </figure>
+      </section>
+
+      <!-- 5 ─────────────────────────────────────────────── -->
+      <section class="q" id="lego" aria-labelledby="lego-h">
+        <p class="q__num k-mono" aria-hidden="true">05</p>
+        <h2 class="q__title" id="lego-h"><span class="q__iw">I wonder why</span> I can&rsquo;t track the next LEGO shipment</h2>
+        <div class="prose">
+          <p>Short answer: you can watch the ship, but not the box. Three things stand in the way.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+        <ol class="barriers">
+          <li><h3><span class="k-eyebrow">Barrier 1</span> Most finished bricks never cross an ocean</h3><p>LEGO builds factories close to the people who buy the sets: Denmark, Hungary and Czechia in Europe; Monterrey, Mexico, with Virginia opening in 2027; China and a $1.3&nbsp;billion plant in Binh Duong, Vietnam, opened on 9 April 2025; and a &euro;1&nbsp;billion Portugal factory announced in November 2026. Ocean boxes mostly carry parts, molds, polymers and electronics.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></li>
+          <li><h3><span class="k-eyebrow">Barrier 2</span> The ship doesn&rsquo;t tell you what&rsquo;s inside</h3><p>LEGO even made a 1,516-piece set of Maersk&rsquo;s green-methanol ship <i>Ane Maersk</i> (set 40955, March 2026), and you can watch her sail live. But tracking a box needs a private key: the container number, the bill of lading, or the booking reference. And even then you get milestone scans, not GPS pings.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></li>
+          <li><h3><span class="k-eyebrow">Barrier 3</span> The public records arrive late, and can be blanked</h3><p>U.S. customs manifests surface on sites like ImportYeti only a few days after a ship arrives, and under 19&nbsp;CFR&nbsp;103.31 an importer can ask for its name to be kept confidential.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></li>
+        </ol>
+
+        <figure class="fig" id="fig-box" aria-labelledby="fig-box-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 6 of 7</p>
+            <h3 class="fig__title" id="fig-box-h">Read a container number like a customs officer</h3>
+          </div>
+          <label class="ctrl ctrl--text"><span class="ctrl__l">Container number (11 characters)</span><input type="text" id="box-in" value="MAEU1234565" maxlength="13" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="box-help"></label>
+          <p class="fig__cap" id="box-help">Four letters (owner code ending in the category letter), six serial digits, one check digit. Try changing a single digit.</p>
+          <div class="box" id="box-parts" aria-hidden="true"><span data-p="owner"></span><span data-p="cat"></span><span data-p="serial"></span><span data-p="check"></span></div>
+          <p class="fig__verdict" id="box-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">Format from the research file, which cites the ISO&nbsp;6346 standard; the check-digit arithmetic is ISO&nbsp;6346&rsquo;s. The default number is made up, so it won&rsquo;t find a real box.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></figcaption>
+        </figure>
+
+        <div class="prose">
+          <p class="aside"><span class="k-eyebrow">The one LEGO shipment everyone tracked</span> In February 1997 a wave hit the container ship <i>Tokio Express</i> 20 miles off Land&rsquo;s End and knocked 62 containers overboard. One held nearly five million LEGO pieces, many of them sea-themed: octopuses, life rafts, and over 33,000 dragons. Researchers still catalogue where they wash up.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+      </section>
+
+      <!-- 6 ─────────────────────────────────────────────── -->
+      <section class="q" id="stack" aria-labelledby="stack-h">
+        <p class="q__num k-mono" aria-hidden="true">06</p>
+        <h2 class="q__title" id="stack-h"><span class="q__iw">I wonder why</span> containers don&rsquo;t need LEGO studs</h2>
+        <div class="prose">
+          <p>LEGO and containers share a religion: fanatical standards, so a piece made anywhere fits gear built decades ago. ISO&nbsp;668 fixes container sizes and weights; ISO&nbsp;1161 fixes the eight steel corner castings on every box.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>The physics are opposite, though. A brick grips its neighbour by friction on its studs. A container has no studs, and its corrugated walls carry almost no stacking weight. Nearly all of it runs down four corner posts into eight corner blocks, 178&nbsp;&times;&nbsp;162&nbsp;&times;&nbsp;118&nbsp;mm and about 11&nbsp;kg each.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-stack" aria-labelledby="fig-stack-h">
+          <div class="fig__head">
+            <p class="k-eyebrow">Poke it <span aria-hidden="true">·</span> 7 of 7</p>
+            <h3 class="fig__title" id="fig-stack-h">Load the stack, follow the weight</h3>
+          </div>
+          <div class="stack">
+            <svg class="stack__svg" id="stack-svg" viewBox="0 0 360 520" aria-hidden="true" focusable="false"></svg>
+            <div class="stack__side">
+              <div class="ctrls ctrls--col">
+                <label class="ctrl"><span class="ctrl__l">Boxes on top of the bottom one</span><input type="range" id="st-n" min="0" max="9" step="1" value="4"><output id="st-n-v" class="k-data" for="st-n">4</output></label>
+                <label class="ctrl"><span class="ctrl__l">Gross weight per box</span><input type="range" id="st-w" min="4000" max="30480" step="20" value="24000"><output id="st-w-v" class="k-data" for="st-w"></output></label>
+              </div>
+              <div class="fig__row">
+                <button class="k-btn" type="button" id="st-minus" aria-label="Remove a box">&minus; Box</button>
+                <button class="k-btn k-btn--accent" type="button" id="st-plus" aria-label="Add a box">+ Box</button>
+              </div>
+              <fieldset class="seg seg--2" id="st-mode">
+                <legend class="k-sr">Joinery</legend>
+                <label><input type="radio" name="stmode" value="box" checked><span>Container</span></label>
+                <label><input type="radio" name="stmode" value="lego"><span>LEGO</span></label>
+              </fieldset>
+              <dl class="meter" id="st-meter">
+                <div><dt>On the bottom box</dt><dd class="k-data" id="st-load"></dd></div>
+                <div><dt>Per corner post</dt><dd class="k-data" id="st-post"></dd></div>
+                <div><dt>Of 192,000 kg allowed</dt><dd class="k-data" id="st-pct"></dd></div>
+              </dl>
+              <div class="gauge" aria-hidden="true"><span id="st-gauge"></span></div>
+              <p class="fig__verdict" id="st-read" aria-live="polite"></p>
+            </div>
+          </div>
+          <figcaption class="fig__cap">Allowable stacking weight 192,000&nbsp;kg (rated at 1.8&nbsp;g vertical acceleration) and max gross 30,480&nbsp;kg per box, from the CSC plate example in the research file. Twistlocks alone suffice only up to 2 tiers on deck; taller stacks need lashing bridges and rods.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> This is a static sketch: real stacks also take rolling, racking and wind loads.</figcaption>
+        </figure>
+
+        <div class="prose">
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="lvc-cap">
+            <table class="data">
+              <caption id="lvc-cap">LEGO vs container, standard for standard<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></caption>
+              <thead><tr><th scope="col"><span class="k-sr">Feature</span></th><th scope="col">LEGO brick</th><th scope="col">Shipping container</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">The standard</th><td>House tolerances, about a tenth of a human hair</td><td>ISO&nbsp;668 sizes; ISO&nbsp;1161 corner castings</td></tr>
+                <tr><th scope="row">What joins them</th><td>Friction on studs and tubes</td><td>Twistlocks in corner castings; cell guides below deck</td></tr>
+                <tr><th scope="row">What carries the weight</th><td>The whole brick wall</td><td>Four corner posts; walls are mostly weatherproofing</td></tr>
+                <tr><th scope="row">Tallest stacks</th><td>Your patience</td><td>Up to 26 tiers on the 24,346-TEU <i>MSC Irina</i></td></tr>
+                <tr><th scope="row">Fall-off rate</th><td>Every Tuesday</td><td>1,478 lost of more than 280 million moved in 2025</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>A deck stack is never still: hulls bend, hatch covers move, cold nights slacken turnbuckles. Keeping losses to five ten-thousandths of a percent is a quiet triumph of 70-year-old steel standards.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+        </div>
+      </section>
+
+      <!-- 7 ─────────────────────────────────────────────── -->
+      <section class="q" id="acme" aria-labelledby="acme-h">
+        <p class="q__num k-mono" aria-hidden="true">07</p>
+        <h2 class="q__title" id="acme-h"><span class="q__iw">I wonder why</span> shipping&rsquo;s gadgets look like an ACME catalog</h2>
+        <div class="prose">
+          <p>Squeezed by EU rules like FuelEU Maritime (2% cleaner onboard energy in 2025, 80% by 2050), short of port land and paying to haul empty boxes, one of the world&rsquo;s most conservative industries is trying genuinely odd hardware.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> Here is the catalogue, with field reports.</p>
+        </div>
+        <ul class="acme" role="list">
+          <li class="acme__item"><p class="acme__no k-mono">Item No. 01</p><h3>The Folding Box</h3><p class="acme__pitch">Accordion-folding containers (4FOLD, Staxxon) bundle empties so two to five ride in one slot.</p><details><summary>Field report</summary><p>No independent benchmark shows them replacing rigid steel at scale: hinges cost more, flex more, fatigue and leak.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></details><p class="acme__v acme__v--meh">Status: anvil pending</p></li>
+          <li class="acme__item"><p class="acme__no k-mono">Item No. 02</p><h3>The 11-Storey Box Vending Machine</h3><p class="acme__pitch">BOXBAY, a DP World and SMS group venture, shelves every container in its own slot of a high-bay rack, cutting yard footprint by up to 70%.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a></sup></p><details><summary>Field report</summary><p>At the Jebel Ali pilot, energy use came in nearly 30% lower than expected, and Busan&rsquo;s Pusan Newport terminal is next.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a></sup></p></details><p class="acme__v acme__v--ok">Status: actually works</p></li>
+          <li class="acme__item"><p class="acme__no k-mono">Item No. 03</p><h3>The 123-Foot Wing</h3><p class="acme__pitch">Rigid WindWings from BAR Technologies, built from wind-turbine material, bolted to Cargill bulk carriers.<sup class="fn"><a href="#ref-15"><span class="k-sr">source </span>15</a></sup></p><details><summary>Field report</summary><p>Their edge is now: they trim fuel on existing hulls instead of waiting for green-fuel bunkering to exist.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></details><p class="acme__v acme__v--ok">Status: catching on</p></li>
+          <li class="acme__item"><p class="acme__no k-mono">Item No. 04</p><h3>The Ship With No Crew</h3><p class="acme__pitch"><i>Yara Birkeland</i>, an 80-metre electric container ship, has sailed its Norwegian fjord run autonomously 175 times since 2022.<sup class="fn"><a href="#ref-14"><span class="k-sr">source </span>14</a></sup></p><details><summary>Field report</summary><p>Regulators still keep two to three crew aboard, and salt spray coats camera lenses every few days. Open ocean is a long way off.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></details><p class="acme__v acme__v--meh">Status: fjords only</p></li>
+          <li class="acme__item"><p class="acme__no k-mono">Item No. 05</p><h3>The Box That Phones Home</h3><p class="acme__pitch">Solar and kinetic trackers bolted to ordinary boxes. Hapag-Lloyd has fitted more than a million dry containers.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p><details><summary>Field report</summary><p>The quiet winner: no new steel, just telemetry on the old.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></details><p class="acme__v acme__v--ok">Status: shipping now</p></li>
+        </ul>
+      </section>
+
+      <section class="q q--end" aria-labelledby="end-h">
+        <h2 class="q__title" id="end-h">So, who owns the world&rsquo;s ports?</h2>
+        <div class="prose">
+          <p>Countries own the coast, the seabed and the quay walls. A club of terminal companies, many of them shipping lines, owns the cranes and runs the gates. Physics owns your tracking map past about 30 nautical miles. And eight steel corner castings carry the rest.</p>
+        </div>
+      </section>
+
+      <!-- methods + sources ──────────────────────────────── -->
+      <section class="back" id="methods" aria-labelledby="methods-h">
+        <h2 class="k-eyebrow" id="methods-h">How we know</h2>
+        <div class="prose">
+          <p>Every number on this page comes from kaaro&rsquo;s research notes (December 2026) or the sources they cite. Port counts depend entirely on definitions, so each count names its definition. Sources disagree: one World Port Index walkthrough counts 174 large and 376 medium ports, 550 in total,<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup> while the list we quote for &ldquo;417 large or medium&rdquo; uses a different edition and leaves some major ports out.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> Throughput figures mix equity-adjusted and gross measures and different years; we say which is which.</p>
+          <p>A footnote marked <b>R</b> means the claim is in the research notes but none of the notes&rsquo; listed URLs carries it. Treat those as reported, not yet independently checked. The two interactives that simulate (the slot grid and the stack) are labelled as models; they show mechanisms, not measurements. Nothing on this page loads anything from another site.</p>
+        </div>
+      </section>
+      <section class="back" id="sources" aria-labelledby="sources-h">
+        <h2 class="k-eyebrow" id="sources-h">Sources</h2>
+        <ol class="sources">
+          <li id="ref-1"><a href="https://www.spatialworkflow.io/world-port-index-explained/" rel="noopener">How Many Ports Are There in the World? The World Port Index</a> <span class="src-host">spatialworkflow.io</span></li>
+          <li id="ref-2"><a href="https://apiindonesia.id/en/produk/pelabuhan-dunia/" rel="noopener">NGA World Port Index, Size &amp; Facilities - API Indonesia</a> <span class="src-host">apiindonesia.id</span></li>
+          <li id="ref-3"><a href="https://forwarderatlas.com/ports/" rel="noopener">Ports classed large or medium in the NGA World Port Index</a> <span class="src-host">forwarderatlas.com</span></li>
+          <li id="ref-4"><a href="https://portwatch.imf.org/pages/data-and-methodology" rel="noopener">Data &amp; Methodology - IMF PortWatch - International Monetary Fund</a> <span class="src-host">portwatch.imf.org</span></li>
+          <li id="ref-5"><a href="https://www.shiportrade.com/directories/ports" rel="noopener">World Sea Ports Directory - Shiportrade</a> <span class="src-host">shiportrade.com</span></li>
+          <li id="ref-6"><a href="https://cargocompass.eu/ports/" rel="noopener">World seaports map and top container ports - CargoCompass</a> <span class="src-host">cargocompass.eu</span></li>
+          <li id="ref-7"><a href="https://portcalls.com/global-terminal-operators-post-strong-growth-invest-more-in-2025/" rel="noopener">Global terminal operators post strong growth, invest more in 2025</a> <span class="src-host">portcalls.com</span></li>
+          <li id="ref-8"><a href="https://www.bssc.pl/2026/07/26/global-container-port-operators-control-almost-50-of-the-market/" rel="noopener">Global container port operators control almost 50% of the market</a> <span class="src-host">bssc.pl</span></li>
+          <li id="ref-9"><a href="https://transportgeography.org/contents/chapter6/port-terminals/public-private-roles-ports/" rel="noopener">Public and Private Roles in Port Management</a> <span class="src-host">transportgeography.org</span></li>
+          <li id="ref-10"><a href="https://bigoceandata.com/ais-explained/" rel="noopener">AIS: How Ships Broadcast Position, and Where It Breaks Down</a> <span class="src-host">bigoceandata.com</span></li>
+          <li id="ref-11"><a href="https://www.asplindia.in/blog/ais-range-how-far-can-your-vessel-actually-be-seen" rel="noopener">AIS range: how far can your vessel actually be seen - ASPL</a> <span class="src-host">asplindia.in</span></li>
+          <li id="ref-12"><a href="https://www.aviation-geeks.com/tools/receiver-range" rel="noopener">ADS-B Receiver Range Calculator: How Far Can It Hear?</a> <span class="src-host">aviation-geeks.com</span></li>
+          <li id="ref-13"><a href="https://www.transportandlogisticsme.com/smart-technology-innovation/the-future-of-container-terminals-is-vertical" rel="noopener">Insight: The Future of Container Terminals is Vertical</a> <span class="src-host">transportandlogisticsme.com</span></li>
+          <li id="ref-14"><a href="https://www.aveva.com/en/our-industrial-life/type/article/tomorrows-phantom-ships/" rel="noopener">Tomorrow's phantom ships - AVEVA</a> <span class="src-host">aveva.com</span></li>
+          <li id="ref-15"><a href="https://trellis.net/article/cargill-using-giant-sails-its-cargo-fleet-cut-greenhouse-emissions/" rel="noopener">Cargill is using giant sails on its cargo fleet to cut greenhouse</a> <span class="src-host">trellis.net</span></li>
+          <li id="ref-16"><a href="https://support.marinetraffic.com/en/articles/9552976-what-benefits-do-i-get-as-an-ais-partner" rel="noopener">What Benefits Do I Get as an AIS Partner? - MarineTraffic</a> <span class="src-host">support.marinetraffic.com</span></li>
+          <li id="ref-17"><a href="https://www.marinetraffic.com/no/p/user-agreement" rel="noopener">User Agreement - AIS Data Services | AIS Marine Traffic</a> <span class="src-host">marinetraffic.com</span></li>
+          <li id="ref-18"><a href="https://www.kpler.com/product/maritime/data-services" rel="noopener">MarineTraffic Data Services - Kpler</a> <span class="src-host">kpler.com</span></li>
+          <li id="ref-19"><a href="https://www.kpler.com/product/maritime" rel="noopener">Kpler maritime intelligence | Ship tracking &amp; predictive analytics</a> <span class="src-host">kpler.com</span></li>
+          <li id="ref-R" class="sources__r"><b>R</b> &mdash; kaaro&rsquo;s research notes, &ldquo;Who Owns the World&rsquo;s Ports, Why Ship Tracking Lags Flight Apps, and Whether Containers Really Stack Like LEGOs&rdquo; (December 2026). Claims here have no matching URL in the notes&rsquo; reference list.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <p class="k-mono"><a href="../">I wonder why</a> <span aria-hidden="true">·</span> episode 01 <span aria-hidden="true">·</span> by kaaro <span aria-hidden="true">·</span> <a href="https://github.com/karx/i-wonder-why">source</a></p>
+    <p class="foot__next">Next episode: <span class="k-data">you tell me.</span></p>
+  </footer>
+</body>
+</html>

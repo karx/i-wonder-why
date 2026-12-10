@@ -1,0 +1,14 @@
+{
+  "name": "i-wonder-why-tools",
+  "private": true,
+  "type": "module",
+  "description": "Dev-only: screenshots, OG image and accessibility checks. The site itself has no dependencies.",
+  "scripts": {
+    "og": "node render-og.mjs",
+    "check": "node ../tests/check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "axe-core": "^4.10.0"
+  }
+}

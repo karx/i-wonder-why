@@ -8,7 +8,7 @@ Each episode starts from one "I wonder why…" question, answers it with numbers
 
 | # | Question | Status |
 | --- | --- | --- |
-| 01 | Who owns the world's ports, why ship tracking lags flight apps, and do containers really stack like LEGO? | In review |
+| 01 | [Who owns the world's ports, why ship tracking lags flight apps, and do containers really stack like LEGO?](ports/) | In review |
 
 ## House rules
 
@@ -16,6 +16,14 @@ Each episode starts from one "I wonder why…" question, answers it with numbers
 - If a count depends on a definition, the page says which definition.
 - Static files only, so it runs on GitHub Pages as is.
 - Works by touch, keyboard and screen reader, and respects reduced motion.
+
+## Run it locally
+
+```sh
+python3 -m http.server 18791 --bind 127.0.0.1   # then open http://127.0.0.1:18791/
+```
+
+Checks and screenshots: see [AGENTS.md](AGENTS.md).
 
 ## License
 

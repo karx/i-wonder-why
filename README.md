@@ -9,6 +9,7 @@ Each episode starts from one plain "I wonder…" question, answers it with numbe
 | # | Question | Status |
 | --- | --- | --- |
 | 01 | [Who owns the world's ports?](ports/) | Published |
+| 05 | [Why can't even a supercomputer skip ahead?](irreducible/) | In review |
 
 ## Framing rules
 

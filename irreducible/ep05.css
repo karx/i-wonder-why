@@ -1,0 +1,49 @@
+/* Episode 05 · irreducible. Episode-only components; shared tokens and layout come from ../css. */
+html, body { background-color: var(--k-bg, #000); }
+.hero__title--long { max-width: 16ch; font-size: clamp(36px, 6.6vw, 88px); }
+.hero__dek--frame { font-style: italic; border-left: 3px solid var(--k-label); padding-left: var(--k-s4); }
+.hero__dek--frame .k-eyebrow { display: block; font-style: normal; margin-bottom: var(--k-s1); }
+.hero__ca { position: absolute; right: var(--k-s5); top: var(--k-s16); width: 240px; }
+.hero__ca canvas { width: 100%; height: auto; display: block; image-rendering: pixelated; }
+@media (max-width: 1000px) { .hero__ca { position: static; margin-top: var(--k-s6); width: min(240px, 70vw); } }
+.lede { margin-top: var(--k-s8); }
+.thesis { margin-top: var(--k-s10); max-width: 70ch; border: 1px solid var(--k-border-strong); border-left: 3px solid var(--k-geo); padding: var(--k-s5); background: var(--k-panel); font: 400 var(--k-fs-lg)/1.6 var(--k-serif); }
+.thesis .k-eyebrow { color: var(--k-geo); margin-bottom: var(--k-s2); }
+.thesis strong { color: #f2f2dc; }
+.thesis + .tldr { margin-top: var(--k-s4); }
+.fig__lede { font: 400 var(--k-fs-md)/1.55 var(--k-serif); max-width: 70ch; }
+.seg--4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 520px) { .seg--4 { grid-template-columns: 1fr 1fr; } }
+.ctrls--row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--k-s4); }
+.k-input { font: 600 var(--k-fs-lg) var(--k-font); color: var(--k-data); background: var(--k-card); border: 1px solid var(--k-border-strong); border-radius: 0; min-height: var(--k-tap); padding: 0 var(--k-s3); width: 100%; box-sizing: border-box; }
+.k-input:focus-visible { outline: 2px solid var(--k-select); outline-offset: 2px; }
+.ca__table { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
+.ca__table li { border: 1px solid var(--k-border); padding: 4px 2px; display: grid; justify-items: center; gap: 3px; font: 600 var(--k-fs-xs)/1 var(--k-font); color: var(--k-dim-text); }
+.ca__table .tri { display: flex; gap: 1px; }
+.ca__table i { display: inline-block; width: 9px; height: 9px; border: 1px solid var(--k-dim); background: #000; }
+.ca__table i.on { background: var(--k-data); border-color: var(--k-data); }
+.ca__table .out i { width: 11px; height: 11px; }
+.ca__cv, .ant__cv, .cg__cv { width: 100%; height: auto; display: block; background: #000; border: 1px solid var(--k-border); image-rendering: pixelated; touch-action: pan-y; }
+.ant__cv { max-width: 480px; aspect-ratio: 1; margin: 0 auto; }
+.ask { border: 1px solid var(--k-border-strong); background: var(--k-panel); padding: var(--k-s4); display: grid; gap: var(--k-s3); }
+.ask__h { font: 700 var(--k-fs-md) var(--k-font); color: var(--k-label); letter-spacing: 0.06em; text-transform: uppercase; }
+.meter--3 dd { word-break: break-all; }
+.readit { margin-top: var(--k-s8); border: 1px solid var(--k-border-strong); border-left: 3px solid var(--k-select); background: var(--k-panel); padding: var(--k-s5); max-width: 74ch; font: 400 var(--k-fs-md)/1.6 var(--k-serif); }
+.readit .k-eyebrow { color: var(--k-select); margin-bottom: var(--k-s2); }
+.readit ul { margin: 0; padding-left: 1.2em; display: grid; gap: var(--k-s2); }
+.readit a { color: var(--k-select); }
+.readit__note { margin-top: var(--k-s4); color: var(--k-body); }
+.debate { margin: var(--k-s10) 0 0; border: 1px solid var(--k-border-strong); background: var(--k-panel); padding: var(--k-s5); display: grid; gap: var(--k-s4); }
+.debate__h { font: 800 clamp(20px, 2.4vw, 26px)/1.2 var(--k-sans); color: #f2f2dc; }
+.debate__cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--k-s5); font: 400 var(--k-fs-md)/1.6 var(--k-serif); }
+.debate__col { border-top: 1px solid var(--k-border-strong); padding-top: var(--k-s3); display: grid; gap: var(--k-s2); align-content: start; }
+.debate__col:last-child .k-eyebrow { color: var(--k-select); }
+@media (max-width: 680px) { .debate__cols { grid-template-columns: 1fr; } }
+.debate__foot { font: 600 var(--k-fs-md)/1.5 var(--k-font); color: var(--k-body); }
+.sure { width: 100%; border-collapse: collapse; font: 400 var(--k-fs-md)/1.45 var(--k-serif); }
+.sure th, .sure td { text-align: left; vertical-align: top; padding: var(--k-s2) var(--k-s3); border-bottom: 1px solid var(--k-border); }
+.sure thead th { font: 600 var(--k-fs-xs) var(--k-font); letter-spacing: 0.08em; text-transform: uppercase; color: var(--k-label); }
+.sure tbody th { font-weight: 400; color: var(--k-body); }
+.st { font: 700 var(--k-fs-xs) var(--k-font); padding: 1px 6px; color: #000; }
+.st--ok { background: var(--k-geo); } .st--open { background: var(--k-label); } .st--warn { background: var(--k-select); }
+.foot__next a { color: var(--k-select); }

@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Why can't even a supercomputer skip ahead? · I wonder why, episode 05 · kaaro</title>
+  <meta name="description" content="I wonder why even a supercomputer can't skip ahead. Computational irreducibility: rules simple enough for graph paper whose future nobody knows how to shortcut, what Wolfram claimed, what is proven, and what is still open.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="kaaro">
+  <link rel="canonical" href="https://karx.github.io/i-wonder-why/irreducible/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="I wonder why · kaaro">
+  <meta property="og:title" content="I wonder why even a supercomputer can't skip ahead.">
+  <meta property="og:description" content="A rule you can follow on graph paper, and no known way to jump to step one million. Two simulations to poke, and the debate behind them.">
+  <meta property="og:url" content="https://karx.github.io/i-wonder-why/irreducible/">
+  <meta property="og:image" content="https://karx.github.io/i-wonder-why/assets/og/ep05-irreducible.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Black poster: I wonder why even a supercomputer can't skip ahead. A rule 30 triangle grows down the right side.">
+  <meta property="article:author" content="kaaro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I wonder why even a supercomputer can't skip ahead.">
+  <meta name="twitter:description" content="A rule you can follow on graph paper, and no known way to jump to step one million.">
+  <meta name="twitter:image" content="https://karx.github.io/i-wonder-why/assets/og/ep05-irreducible.png">
+  <meta name="twitter:image:alt" content="Poster: I wonder why even a supercomputer can't skip ahead.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/story.css">
+  <link rel="stylesheet" href="ep05.css">
+  <script type="module" src="ep05.js"></script>
+</head>
+<body>
+  <a class="k-skip" href="#story">Skip to the story</a>
+  <header class="tb">
+    <a class="tb__brand" href="../"><span class="tb__kaaro">kaaro</span><span class="tb__slash" aria-hidden="true">/</span><span>i wonder why</span><span class="k-sr">, series home</span></a>
+    <span class="tb__ep k-mono" aria-hidden="true">EP 05 · IRREDUCIBLE</span>
+    <nav class="tb__nav" aria-label="Questions in this episode">
+      <a href="#jump">Jump</a><a href="#rule30">Rule 30</a><a href="#claim">Claim</a><a href="#ant">Ant</a><a href="#fair">Fair</a><a href="#sure">How sure</a><a href="#sources">Sources</a>
+    </nav>
+    <div class="tb__progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
+
+  <main id="story">
+    <article>
+      <header class="hero" id="top">
+        <p class="k-eyebrow hero__eyebrow">I wonder <span aria-hidden="true">·</span> Episode 05</p>
+        <h1 class="hero__title hero__title--long">I wonder why even a supercomputer can&rsquo;t <span class="hero__hl">skip ahead.</span></h1>
+        <p class="hero__dek hero__dek--frame"><span class="k-eyebrow">kaaro&rsquo;s framing</span> &ldquo;I wonder why some systems are pockets of irreducibility &mdash; why the only way to know what happens at step n is to actually compute step n.&rdquo;</p>
+        <p class="hero__byline k-mono">by <a href="https://github.com/karx">kaaro</a> <span aria-hidden="true">·</span> <span id="readtime">14 min read</span> <span aria-hidden="true">·</span> <time datetime="2026-12">December 2026</time> <span aria-hidden="true">·</span> 3 things to poke</p>
+        <div class="hero__ca" aria-hidden="true"><canvas id="hero-cv" width="240" height="120"></canvas></div>
+        <div class="lede prose">
+          <p>Every day, the big forecasting centres run the whole atmosphere forward on supercomputers; a 2015 review in <i>Nature</i> called global weather prediction a computational problem comparable to simulating the human brain or the early Universe.<sup class="fn"><a href="#ref-31"><span class="k-sr">source </span>31</a></sup> In 2005 the Millennium Simulation followed the growth of dark-matter structure, the scaffolding galaxies form on, in what its authors called the largest such simulation ever carried out.<sup class="fn"><a href="#ref-32"><span class="k-sr">source </span>32</a></sup> And since 2021 a neural network, AlphaFold, has predicted protein structures with accuracy competitive with experiments in most test cases. It learns the answer from known structures; it doesn&rsquo;t simulate the folding atom by atom.<sup class="fn"><a href="#ref-30"><span class="k-sr">source </span>30</a></sup></p>
+          <p>Now take a rule so simple you could follow it on graph paper: a row of black and white squares, where each square&rsquo;s next colour depends only on itself and its two neighbours. For the rule called rule 30, nobody knows a way to get the middle square at step one million without working out the steps in between. Stephen Wolfram, who has put up prize money for exactly this question, describes the direct method as about n&sup2; cell updates for n steps.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> All that hardware, and on this one, no skipping ahead.</p>
+        </div>
+        <aside class="thesis" aria-labelledby="thesis-h">
+          <h2 class="k-eyebrow" id="thesis-h">The emergence thread</h2>
+          <p><strong>Local rules plus interaction produce global structure nobody designed.</strong> Irreducibility is why that feels like magic rather than mechanism. If the only way to see the nest, the ant&rsquo;s highway or the crowd&rsquo;s verdict is to run every step, then nobody, not the ant and not us, sees it coming from the rule alone.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a><span aria-hidden="true">,</span><a href="#ref-27"><span class="k-sr">source </span>27</a><span aria-hidden="true">,</span><a href="#ref-29"><span class="k-sr">source </span>29</a></sup></p>
+        </aside>
+        <aside class="tldr" aria-labelledby="tldr-h">
+          <h2 class="k-eyebrow" id="tldr-h">The short version</h2>
+          <ul>
+            <li><strong>Some rules have shortcuts.</strong> Rule 90 draws Pascal&rsquo;s triangle in odd and even, so any square at any step can be read off from binary digits, no simulation needed.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a><span aria-hidden="true">,</span><a href="#ref-15"><span class="k-sr">source </span>15</a></sup></li>
+            <li><strong>Some rules have no known shortcut.</strong> Wolfram calls this <em>computational irreducibility</em> and argues it is the normal state of complex systems.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a><span aria-hidden="true">,</span><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> For rule 110 it is proven that some questions about its future can&rsquo;t be answered by any algorithm at all.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup></li>
+            <li><strong>But &ldquo;no shortcut&rdquo; is mostly unproven.</strong> Wolfram presents it as a principle backed by evidence, not a theorem.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup> Critics add that coarse questions about &ldquo;irreducible&rdquo; systems can still be predictable.<sup class="fn"><a href="#ref-22"><span class="k-sr">source </span>22</a><span aria-hidden="true">,</span><a href="#ref-23"><span class="k-sr">source </span>23</a></sup></li>
+          </ul>
+        </aside>
+      </header>
+
+      <section class="q" id="jump" data-module="shortcut" aria-labelledby="jump-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">01</p>
+        <h2 class="q__title" id="jump-h"><span class="q__iw">I wonder&hellip;</span> can&rsquo;t a computer just jump straight to the answer?</h2>
+        <div class="prose">
+          <p>Often, yes, and that is what most of physics has been. Wolfram opens the &ldquo;Computational Irreducibility&rdquo; section of <i>A New Kind of Science</i> (chapter 12, section 6, page 737) with the planet: once you have a formula for an idealised orbit, you &ldquo;just plug in numbers&rdquo; to find where the planet will be, without tracing its steps.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> He frames the great triumphs of theoretical science as ways &ldquo;to reduce the amount of computational work&rdquo; needed to predict a system.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+          <p>The simplest cellular automata have the same kind of shortcut. Rule 90 sets each square to the <em>exclusive or</em> of its two neighbours, which is addition modulo 2, so from a single black square it draws Pascal&rsquo;s triangle reduced mod 2, a Sierpi&#324;ski triangle.<sup class="fn"><a href="#ref-14"><span class="k-sr">source </span>14</a></sup> Wolfram described exactly that pattern, and its self-similarity, in a 1984 note on the geometry of binomial coefficients.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a></sup> Lucas&rsquo;s theorem then finishes the job: a binomial coefficient C(m, k) is odd exactly when every 1 in k&rsquo;s binary digits is also a 1 in m&rsquo;s.<sup class="fn"><a href="#ref-15"><span class="k-sr">source </span>15</a></sup> So &ldquo;is the square at step n, position x black?&rdquo; becomes one bitwise test. Lawrence Gray makes the same point in his review: because rule 90 is linear, &ldquo;it turns out to be easy to find an explicit formula for any given trajectory.&rdquo;<sup class="fn"><a href="#ref-20"><span class="k-sr">source </span>20</a></sup></p>
+          <p>Wolfram&rsquo;s own examples on NKS pages 744&ndash;745 go further. For rules 188 and 60 he builds a second automaton that takes a cell&rsquo;s coordinates in binary and returns its colour, so &ldquo;the outcome of a million steps of evolution &hellip; is now determined by just 20 steps,&rdquo; 20 being the number of binary digits in 1,000,000.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> That, he argues, is what a good formula is: something you can evaluate in steps that grow with the <em>number of digits</em> of the input, not with its size.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-rules" data-claims="caption" aria-labelledby="fig-rules-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 1 of 3 <span aria-hidden="true">·</span> simulation</p>
+            <h3 class="fig__title" id="fig-rules-h">Pick a rule, then ask for a far-off square</h3>
+          </div>
+          <p class="fig__lede">Every row is one step. Each square looks at itself and its two neighbours and follows the rule&rsquo;s table. Then ask for one square, many steps down. For rule 90 the page uses the shortcut. For anything else it has to compute every step, and counts the work.</p>
+          <fieldset class="seg seg--4" id="ca-preset">
+            <legend class="k-sr">Rule preset</legend>
+            <label><input type="radio" name="capreset" value="30" checked><span>Rule 30</span></label>
+            <label><input type="radio" name="capreset" value="90"><span>Rule 90</span></label>
+            <label><input type="radio" name="capreset" value="110"><span>Rule 110</span></label>
+            <label><input type="radio" name="capreset" value="184"><span>Rule 184</span></label>
+          </fieldset>
+          <div class="ctrls ctrls--row">
+            <div class="ctrl ctrl--num"><label class="ctrl__l" for="ca-rule">Any rule, 0 to 255</label><input class="k-input" type="number" id="ca-rule" min="0" max="255" step="1" value="30" inputmode="numeric"></div>
+            <div class="ctrl ctrl--num"><label class="ctrl__l" for="ca-start">Start from</label><select class="k-input" id="ca-start"><option value="one" selected>one black square</option><option value="random">random row</option></select></div>
+          </div>
+          <ol class="ca__table" id="ca-table" aria-label="The rule's table: each pattern of three squares and the square it produces"></ol>
+          <div class="fig__row">
+            <button class="k-btn k-btn--accent" type="button" id="ca-play">Play</button>
+            <button class="k-btn" type="button" id="ca-step">Step one row</button>
+            <button class="k-btn" type="button" id="ca-reset">Restart</button>
+          </div>
+          <canvas class="ca__cv" id="ca-cv" width="644" height="320" role="img" aria-label="The rule's pattern, one row per step. The text below describes it."></canvas>
+          <p class="fig__verdict" id="ca-read" aria-live="polite"></p>
+          <div class="ask" role="group" aria-labelledby="ask-h">
+            <h4 class="ask__h" id="ask-h">The shortcut panel</h4>
+            <div class="ctrls ctrls--row">
+              <div class="ctrl ctrl--num"><label class="ctrl__l" for="ask-n">Step number</label><input class="k-input" type="number" id="ask-n" min="1" max="1000000000000" step="1" value="3000" inputmode="numeric"></div>
+              <div class="ctrl ctrl--num"><label class="ctrl__l" for="ask-x">Squares right of centre</label><input class="k-input" type="number" id="ask-x" min="-1000000" max="1000000" step="1" value="0" inputmode="numeric"></div>
+            </div>
+            <div class="fig__row"><button class="k-btn k-btn--accent" type="button" id="ask-go">Find that square</button><button class="k-btn" type="button" id="ask-stop" disabled>Stop</button></div>
+            <dl class="meter meter--3">
+              <div><dt>Method</dt><dd class="k-data" id="ask-m">&mdash;</dd></div>
+              <div><dt>Steps computed</dt><dd class="k-data" id="ask-s">0</dd></div>
+              <div><dt>Square updates</dt><dd class="k-data" id="ask-u">0</dd></div>
+            </dl>
+            <p class="fig__verdict" id="ask-read" aria-live="polite"></p>
+          </div>
+          <figcaption class="fig__cap">A real simulation of Wolfram&rsquo;s elementary cellular automata, numbered as in his scheme;<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> not a model of anything physical. The rule 90 shortcut uses Pascal&rsquo;s triangle mod 2 and Lucas&rsquo;s theorem.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a><span aria-hidden="true">,</span><a href="#ref-14"><span class="k-sr">source </span>14</a><span aria-hidden="true">,</span><a href="#ref-15"><span class="k-sr">source </span>15</a></sup> For every other rule this page knows no shortcut, so it computes the whole growing triangle of squares, the direct method Wolfram describes for rule 30.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> The panel always starts from one black square. It computes at most 5,000 steps to keep phones responsive; for rule 90 the shortcut answers up to step 10<sup>12</sup> and checks itself against the simulation when n is at most 5,000. &ldquo;No shortcut here&rdquo; means none coded on this page; many rules do have one.</figcaption>
+        </figure>
+      </section>
+
+      <section class="q" id="rule30" data-module="rule30" aria-labelledby="rule30-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">02</p>
+        <h2 class="q__title" id="rule30-h"><span class="q__iw">I wonder&hellip;</span> so why can&rsquo;t anyone find a shortcut for <span data-claim="ui">rule 30</span>?</h2>
+        <div class="prose">
+          <p>People have tried, starting with Wolfram. On NKS page 745 he writes that when he first generated such patterns he &ldquo;spent a huge amount of time&rdquo; trying to compute each cell&rsquo;s colour directly, and that never making much progress &ldquo;first led me to consider the possibility that there could be a phenomenon like computational irreducibility.&rdquo;<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> His notes date the explicit concept to 1984.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup></p>
+          <p>Rule 30 isn&rsquo;t completely opaque. You can tell instantly that a square outside the central triangle is white, and rule 110 can be fast-forwarded briefly where a few separate structures drift apart (NKS page 746).<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> Wolfram calls these &ldquo;superficial&rdquo; reducibility.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> Gray&rsquo;s review cites one rigorous result for rule 30: Erica Jen proved that, from the simple starting row in his example, the colours of any two adjacent cells never become periodic.<sup class="fn"><a href="#ref-20"><span class="k-sr">source </span>20</a></sup></p>
+          <p>In 2019 Wolfram turned the question into three prize problems. Problem 1: does rule 30&rsquo;s centre column ever become periodic? It hasn&rsquo;t in the first billion steps, but that is not a proof. Problem 3: does computing the nth cell of the centre column take at least on the order of n effort?<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> That last one is computational irreducibility for rule 30, stated precisely, and Wolfram poses it as open.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">Read the gap carefully</span> The direct method costs about n&sup2; updates; Problem 3 asks whether anything can beat roughly n.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> So &ldquo;irreducible&rdquo; for rule 30 doesn&rsquo;t mean &ldquo;proven to need all n&sup2; steps.&rdquo; It means nobody has found a method that avoids doing something like every step, and nobody has proven that no such method exists.</p>
+        </div>
+      </section>
+
+      <section class="q" id="claim" data-module="wolfram" aria-labelledby="claim-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">03</p>
+        <h2 class="q__title" id="claim-h"><span class="q__iw">I wonder&hellip;</span> what exactly did Wolfram say?</h2>
+        <div class="prose">
+          <p><strong>1985, the paper.</strong> In &ldquo;Undecidability and Intractability in Theoretical Physics&rdquo; (<i>Physical Review Letters</i> 54, 735), Wolfram argues that a computer &ldquo;can determine the outcome of its own evolution only by explicitly following it through: No shortcut is possible. Such computational irreducibility occurs whenever a physical system can act as a computer.&rdquo;<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup> He adds that computational reducibility &ldquo;may well be the exception rather than the rule,&rdquo; and that questions about infinite time, volume or precision can be formally undecidable.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup> Note the hedges: &ldquo;may well be,&rdquo; &ldquo;suggests.&rdquo;<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></p>
+          <p><strong>2002, the book: the principle.</strong> Chapter 12 of <i>A New Kind of Science</i> is &ldquo;The Principle of Computational Equivalence.&rdquo; Its most general statement (section 2, pages 716&ndash;717): &ldquo;almost all processes that are not obviously simple can be viewed as computations of equivalent sophistication.&rdquo;<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> Irreducibility is presented as a consequence. Page 738: it is &ldquo;a very fundamental phenomenon that follows from the Principle of Computational Equivalence.&rdquo;<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+          <p><strong>The one real argument.</strong> On pages 742&ndash;743 Wolfram gives the step that <em>is</em> rigorous: a universal system can emulate any system, including one trying to outrun it, so &ldquo;nothing can systematically outrun the universal system,&rdquo; since anything that could would have to outrun itself.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> That is a diagonal argument in the spirit of Turing&rsquo;s 1936 proof that there is &ldquo;no general process&rdquo; for deciding which machines run forever.<sup class="fn"><a href="#ref-26"><span class="k-sr">source </span>26</a></sup> The leap is the next step: that &ldquo;almost any system whose behavior is not obviously simple&rdquo; is universal, even from simple starting conditions.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+          <p><strong>Against chaos theory.</strong> Page 739: chaos says you need the exact starting state to predict; irreducibility says that &ldquo;even if in principle one has all the information,&rdquo; prediction can still take &ldquo;an irreducible amount of computational work.&rdquo;<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> Page 748 is the strongest claim: there &ldquo;can be no easy theory for almost any behavior that seems to us complex.&rdquo;<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+          <p><strong>Principle, not proof, in his own words.</strong> In section 4, &ldquo;The Validity of the Principle&rdquo; (from page 726), Wolfram says the principle could still turn out invalid in some aspect, that confidence grows &ldquo;as more and more evidence is accumulated,&rdquo; and that statements open to &ldquo;the traditional methods of mathematical proof will tend to be largely irrelevant to the true Principle.&rdquo;<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup> He concedes rule 30&rsquo;s universality is unproven: &ldquo;there can still be doubts until this has been proved for certain.&rdquo;<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup> In the notes he floats defining an &ldquo;amount of computation&rdquo; as a quantity with laws &ldquo;vaguely analogous&rdquo; to thermodynamics, a proposal, not a theorem.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup></p>
+          <p><strong>Undecidable and intractable.</strong> Section 8 (from page 753) ties irreducibility to the 1930s results. Page 754 shows four cellular automaton patterns: one dies out after 36 steps, one takes 1,017 steps, and two are unresolved after a million steps; there appears to be no finite computation that can guarantee the outcome.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> For finite questions he links irreducibility to NP-completeness.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup></p>
+          <p><strong>Mathematics itself.</strong> Section 9, &ldquo;Implications for Mathematics and Its Foundations&rdquo; (from page 772), argues irreducibility makes it &ldquo;essentially inevitable that there will be short theorems that only allow long proofs,&rdquo; and that an irreducible system with undecidable questions &ldquo;cannot be both complete and consistent,&rdquo; a G&ouml;del-like result reached by his route.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> He returns to this in a 2022 essay, &ldquo;The Physicalization of Metamathematics and Its Implications for the Foundations of Mathematics,&rdquo; where irreducibility sits at the bottom and observers like us sample pockets of regularity on top.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></p>
+          <p><strong>Pockets.</strong> kaaro&rsquo;s phrase has a Wolfram echo. Asked in 2011 whether a system with &ldquo;pockets of reducibility&rdquo; is still irreducible, he answered that it is the processes, not the universe, that are irreducible: to predict them &ldquo;you actually have to run it and see.&rdquo;<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> His 2017 retrospective puts the weather in the same frame: &ldquo;Is there a way to work out how a weather system will develop? It might be computationally irreducible.&rdquo;<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup></p>
+        </div>
+        <aside class="readit" aria-labelledby="readit-h">
+          <h3 class="k-eyebrow" id="readit-h">Read it yourself</h3>
+          <ul>
+            <li>Wolfram, 1985, <a href="https://doi.org/10.1103/PhysRevLett.54.735" rel="noopener">PRL 54, 735</a>; <a href="https://content.wolfram.com/sw-publications/academic/1985/undecidability-and-intractability-in-theoretical-physics.pdf" rel="noopener">free author copy</a>.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></li>
+            <li>NKS chapter 12, <a href="https://www.wolframscience.com/nks/p737--computational-irreducibility/" rel="noopener">section 6, &ldquo;Computational Irreducibility&rdquo;, page 737 onward</a>, free online.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></li>
+            <li>NKS <a href="https://www.wolframscience.com/nks/p716--outline-of-the-principle/" rel="noopener">section 2, page 716</a>, and <a href="https://files.wolframcdn.com/pub/www.wolframscience.com/nks/nks-ch12-sec4.pdf" rel="noopener">section 4 (PDF)</a>.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a><span aria-hidden="true">,</span><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></li>
+            <li>NKS <a href="https://files.wolframcdn.com/pub/www.wolframscience.com/nks/nks-ch12-sec8.pdf" rel="noopener">section 8 (PDF)</a> and <a href="https://files.wolframcdn.com/pub/www.wolframscience.com/nks/nks-ch12-sec9.pdf" rel="noopener">section 9 (PDF)</a>.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a><span aria-hidden="true">,</span><a href="#ref-6"><span class="k-sr">source </span>6</a></sup></li>
+            <li>NKS notes, <a href="https://www.wolframscience.com/nks/notes-12-6--history-of-computational-irreducibility/" rel="noopener">history of computational irreducibility, page 1132</a>.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup></li>
+            <li>Wolfram, 2019, <a href="https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/" rel="noopener">Announcing the Rule 30 Prizes</a>.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></li>
+            <li>Cook, 2004, <a href="https://wpmedia.wolfram.com/sites/13/2018/02/15-1-1.pdf" rel="noopener">rule 110 universality (PDF)</a>; Israeli &amp; Goldenfeld, <a href="https://arxiv.org/abs/nlin/0309047" rel="noopener">arXiv nlin/0309047</a>.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a><span aria-hidden="true">,</span><a href="#ref-22"><span class="k-sr">source </span>22</a></sup></li>
+            <li>The critics: <a href="https://arxiv.org/abs/quant-ph/0206089" rel="noopener">Aaronson</a>, <a href="https://www.ams.org/notices/200302/fea-gray.pdf" rel="noopener">Gray</a>, <a href="http://bactra.org/reviews/wolfram/" rel="noopener">Shalizi</a>.<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a><span aria-hidden="true">,</span><a href="#ref-20"><span class="k-sr">source </span>20</a><span aria-hidden="true">,</span><a href="#ref-21"><span class="k-sr">source </span>21</a></sup></li>
+          </ul>
+          <p class="readit__note"><b>A title that doesn&rsquo;t exist.</b> We looked for a Wolfram essay called &ldquo;Irreducibility and the Foundations of Mathematics&rdquo; and found none. The closest real pieces are NKS chapter 12 section 9 and the 2022 metamathematics essay, cited above.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a><span aria-hidden="true">,</span><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></p>
+        </aside>
+      </section>
+
+      <section class="q" id="ant" data-module="langton" aria-labelledby="ant-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">04</p>
+        <h2 class="q__title" id="ant-h"><span class="q__iw">I wonder&hellip;</span> why does Langton&rsquo;s ant suddenly start building a road?</h2>
+        <div class="prose">
+          <p>Chris Langton&rsquo;s virtual ant lives on a grid of white squares. On white, turn right; on black, turn left; flip the square&rsquo;s colour; step forward. A. Gajardo, A. Moreira and E. Goles describe what follows: a roughly symmetric path for the first 500 steps, then seemingly random wandering for about 10,000 steps, &ldquo;until it suddenly starts building an infinite diagonal &lsquo;highway&rsquo;.&rdquo;<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a></sup> Wikipedia gives the switch as step 9,977 and the highway&rsquo;s cycle as 104 steps.<sup class="fn"><a href="#ref-28"><span class="k-sr">source </span>28</a></sup> Our simulation, below, finds the 104-step repeat holding from step 9,976 when counting from zero, the same moment.</p>
+          <p>Nothing in the four-line rule announces the road. The conjecture that the ant <em>always</em> ends up building a highway, from any finite starting pattern, is unproven; what is known is that its path is always unbounded.<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a><span aria-hidden="true">,</span><a href="#ref-28"><span class="k-sr">source </span>28</a></sup> Gajardo and colleagues went further: by laying out the starting squares cleverly, a single ant can evaluate any Boolean circuit, which makes it universal, and some questions about it undecidable.<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a></sup> Irreducibility, proven for a bug on graph paper.</p>
+          <p>The real ants of episode two have the same flavour. To explain why <i>Lasius niger</i> pillars come out regularly spaced, Ana&iuml;s Khuong and colleagues didn&rsquo;t solve an equation; they built a 3D stochastic model of individual ants, ran it, and found it reproduced the pillars, with the pheromone&rsquo;s lifetime as the most influential setting.<sup class="fn"><a href="#ref-29"><span class="k-sr">source </span>29</a></sup> Nobody, to our knowledge, has a formula that takes pick-up and drop rates and returns the spacing; we found none in the sources we read. See <a href="../ants/">the ants episode</a>.</p>
+        </div>
+
+        <figure class="fig" id="fig-ant" data-claims="caption" aria-labelledby="fig-ant-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 2 of 3 <span aria-hidden="true">·</span> simulation</p>
+            <h3 class="fig__title" id="fig-ant-h">Run Langton&rsquo;s ant and wait for the road</h3>
+          </div>
+          <div class="fig__row">
+            <button class="k-btn k-btn--accent" type="button" id="ant-play">Play</button>
+            <button class="k-btn" type="button" id="ant-step">Step 100</button>
+            <button class="k-btn" type="button" id="ant-jump">Jump to step 12,000</button>
+            <button class="k-btn" type="button" id="ant-reset">Restart</button>
+          </div>
+          <div class="ctrls"><div class="ctrl"><label class="ctrl__l" for="ant-speed">Steps per frame</label><output class="k-data" id="ant-speed-v" for="ant-speed">40</output><input type="range" id="ant-speed" min="1" max="400" step="1" value="40"></div></div>
+          <canvas class="ant__cv" id="ant-cv" width="480" height="480" role="img" aria-label="Langton's ant grid. The readout below gives the step and phase."></canvas>
+          <dl class="meter meter--3">
+            <div><dt>Step</dt><dd class="k-data" id="ant-t">0</dd></div>
+            <div><dt>Black squares</dt><dd class="k-data" id="ant-b">0</dd></div>
+            <div><dt>Phase</dt><dd class="k-data" id="ant-p">start</dd></div>
+          </dl>
+          <p class="fig__verdict" id="ant-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">A real simulation of Langton&rsquo;s ant from an all-white grid of 240 by 240 squares. Phases follow Gajardo et al.: symmetric for about 500 steps, chaotic for about 10,000, then the highway.<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a></sup> &ldquo;Highway&rdquo; is flagged once the ant&rsquo;s position after 104 steps has shifted by the same two squares diagonally for three cycles running, the 104-step period reported on Wikipedia.<sup class="fn"><a href="#ref-28"><span class="k-sr">source </span>28</a></sup> The run stops when the highway reaches the grid&rsquo;s edge.</figcaption>
+        </figure>
+      </section>
+
+      <section class="q" id="fair" data-module="critiques" aria-labelledby="fair-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">05</p>
+        <h2 class="q__title" id="fair-h"><span class="q__iw">I wonder&hellip;</span> is it really impossible, or has nobody found the trick yet?</h2>
+        <div class="prose">
+          <p>This is the honest fault line: is irreducibility a fact about the world, or about us? Here is what each side can actually show.</p>
+          <p><strong>What is proven.</strong> Turing proved in 1936 that no general procedure decides whether a machine will ever stop.<sup class="fn"><a href="#ref-26"><span class="k-sr">source </span>26</a></sup> Matthew Cook proved that rule 110 is universal, &ldquo;implying that many questions concerning its behavior, such as whether a particular sequence of bits will occur, or whether the behavior will become periodic, are formally undecidable.&rdquo;<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup> Turlough Neary and Damien Woods then showed that predicting t steps of rule 110 is <em>P-complete</em>: as hard as any problem a computer can solve in polynomial time.<sup class="fn"><a href="#ref-17"><span class="k-sr">source </span>17</a></sup> That is the closest thing to a proof of irreducibility for a specific rule, and it is still weaker than &ldquo;you must run every step.&rdquo; P-complete problems are widely believed, but not proven, to resist large parallel speed-ups.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p><strong>What is not proven.</strong> That rule 30, or most complex systems, are irreducible. Wolfram poses rule 30&rsquo;s case as an open prize problem,<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> and says himself that his principle rests on evidence rather than proof.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup> Proving that a specific problem needs a certain amount of computation is exactly the kind of lower bound complexity theory struggles with; P versus NP is the famous unsolved instance. Scott Aaronson&rsquo;s review argues that Wolfram&rsquo;s principle &ldquo;does not have the relevance to NP-completeness that he asserts for it,&rdquo; and that enumerating small programs can&rsquo;t settle whether a better one exists.<sup class="fn"><a href="#ref-21"><span class="k-sr">source </span>21</a></sup> Gray finds &ldquo;very little hard evidence&rdquo; for the principle and notes that &ldquo;obviously simple&rdquo; is &ldquo;pretty much left undefined.&rdquo;<sup class="fn"><a href="#ref-20"><span class="k-sr">source </span>20</a></sup> Cosma Shalizi&rsquo;s review is far harsher about the book overall, while calling the rule 110 proof &ldquo;genuinely impressive, though not so impressive as Wolfram makes it out to be.&rdquo;<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup></p>
+          <p><strong>Shortcuts at a coarser scale.</strong> Navot Israeli and Nigel Goldenfeld asked a different question: what if you only want the big picture? They coarse-grained elementary automata in all four of Wolfram&rsquo;s classes and found that &ldquo;computationally irreducible physical processes can be predictable and even computationally reducible at a coarse-grained level of description,&rdquo; including at least one rule known to be universal.<sup class="fn"><a href="#ref-22"><span class="k-sr">source </span>22</a></sup> Their follow-up concludes that because we usually want only coarse information, complex systems &ldquo;can be predictable and even decidable at some level of description.&rdquo;<sup class="fn"><a href="#ref-23"><span class="k-sr">source </span>23</a></sup> Their first worked example: blocks of three cells of the seemingly random rule 146, mapped to black only when all three are black, evolve exactly like the trivial rule 128.<sup class="fn"><a href="#ref-22"><span class="k-sr">source </span>22</a></sup> The toggle below checks that.</p>
+          <p><strong>Attempts to make it rigorous.</strong> Herv&eacute; Zwirn and Jean-Paul Delahaye proposed a formal definition and proved that, under it, no computation of an irreducible object&rsquo;s nth state can be faster than simulating it.<sup class="fn"><a href="#ref-24"><span class="k-sr">source </span>24</a></sup> Jonathan Gorard proposed a category-theory formalisation in 2023.<sup class="fn"><a href="#ref-25"><span class="k-sr">source </span>25</a></sup> Both define irreducibility precisely; neither shows that rule 30 or the weather meets the definition.<sup class="fn"><a href="#ref-24"><span class="k-sr">source </span>24</a><span aria-hidden="true">,</span><a href="#ref-25"><span class="k-sr">source </span>25</a></sup> Wolfram himself sees no conflict with coarse-graining: his 2022 essay says that at a coarse level, &ldquo;much like in the case of an ordinary gas,&rdquo; regularities emerge on top of the irreducible detail.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-coarse" data-claims="caption" aria-labelledby="fig-coarse-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 3 of 3 <span aria-hidden="true">·</span> simulation</p>
+            <h3 class="fig__title" id="fig-coarse-h">Zoom out on rule 146 and the noise becomes predictable</h3>
+          </div>
+          <fieldset class="seg seg--2" id="cg-view">
+            <legend class="k-sr">Which view</legend>
+            <label><input type="radio" name="cgview" value="fine" checked><span>Fine: rule 146</span></label>
+            <label><input type="radio" name="cgview" value="coarse"><span>Coarse: blocks of three</span></label>
+          </fieldset>
+          <div class="fig__row"><button class="k-btn" type="button" id="cg-new">New random start</button></div>
+          <canvas class="cg__cv" id="cg-cv" width="600" height="300" role="img" aria-label="Rule 146 pattern or its coarse-grained version. The text below describes it."></canvas>
+          <p class="fig__verdict" id="cg-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">After Israeli &amp; Goldenfeld: super-cells of three, black only if all three are black, one coarse step per three fine steps; the coarse rule is rule 128.<sup class="fn"><a href="#ref-22"><span class="k-sr">source </span>22</a></sup> The page runs both and counts how many coarse cells the shortcut gets right. Our own run, not their figure. The catch, which they state: the coarse view throws away the small-scale detail.<sup class="fn"><a href="#ref-22"><span class="k-sr">source </span>22</a></sup></figcaption>
+        </figure>
+
+        <div class="debate" role="group" aria-labelledby="cook-h">
+          <h3 class="debate__h" id="cook-h">The <span data-claim="ui">rule 110</span> proof, and why it took years to publish</h3>
+          <div class="debate__cols">
+            <div class="debate__col"><p class="k-eyebrow">What happened</p><p>Cook did the work while assisting Wolfram on NKS, as his paper&rsquo;s first lines say.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup> He presented it at the Santa Fe Institute conference CA98; Wolfram Research said this broke his nondisclosure agreement and got a court order keeping the paper out of the proceedings.<sup class="fn"><a href="#ref-18"><span class="k-sr">source </span>18</a></sup> The construction appeared in NKS in 2002<sup class="fn"><a href="#ref-21"><span class="k-sr">source </span>21</a></sup> and as Cook&rsquo;s own paper in <i>Complex Systems</i> in 2004.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a><span aria-hidden="true">,</span><a href="#ref-18"><span class="k-sr">source </span>18</a></sup></p></div>
+            <div class="debate__col"><p class="k-eyebrow">How sure we are</p><p>That account comes from Wikipedia, which cites further sources we did not open.<sup class="fn"><a href="#ref-18"><span class="k-sr">source </span>18</a></sup> Shalizi reports that Wolfram Research lawyers threatened his co-authors and employer over a citation to &ldquo;a certain mathematical proof&rdquo; claimed as a trade secret, which fits the story but doesn&rsquo;t name it.<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> The court case number, Wolfram Research v. Cook, Central District of Illinois, 2000, comes from a search result, not a court record we read.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p></div>
+          </div>
+          <p class="debate__foot">The maths isn&rsquo;t in dispute. The credit and the delay are a story about a company owning research, and they don&rsquo;t change the theorem.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a><span aria-hidden="true">,</span><a href="#ref-19"><span class="k-sr">source </span>19</a></sup></p>
+        </div>
+      </section>
+
+      <section class="q q--end" id="sure" aria-labelledby="sure-h">
+        <h2 class="q__title" id="sure-h">How sure are we?</h2>
+        <figure class="fig fig--quiet" data-claims="caption" aria-labelledby="sure-t">
+          <h3 class="k-sr" id="sure-t">Claims on this page, by strength of evidence</h3>
+          <div class="table-wrap">
+            <table class="sure">
+              <thead><tr><th scope="col">Claim</th><th scope="col">Status</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">No algorithm decides halting in general</th><td><span class="st st--ok">Proven</span> (Turing, 1936)</td></tr>
+                <tr><th scope="row">Rule 110 is universal; some questions about it are undecidable</th><td><span class="st st--ok">Proven</span> (Cook, 2004)</td></tr>
+                <tr><th scope="row">Predicting rule 110 is P-complete</th><td><span class="st st--ok">Proven</span> (Neary &amp; Woods, 2006)</td></tr>
+                <tr><th scope="row">Langton&rsquo;s ant is universal; its path is unbounded</th><td><span class="st st--ok">Proven</span></td></tr>
+                <tr><th scope="row">Rule 90 has an exact shortcut</th><td><span class="st st--ok">Proven</span> (Lucas&rsquo;s theorem)</td></tr>
+                <tr><th scope="row">Some &ldquo;irreducible&rdquo; rules are predictable when coarse-grained</th><td><span class="st st--ok">Shown</span> for specific rules</td></tr>
+                <tr><th scope="row">Langton&rsquo;s ant always builds a highway</th><td><span class="st st--open">Open</span> conjecture</td></tr>
+                <tr><th scope="row">Rule 30&rsquo;s nth cell needs about n work</th><td><span class="st st--open">Open</span> (prize problem 3)</td></tr>
+                <tr><th scope="row">Almost every complex system is irreducible</th><td><span class="st st--warn">Principle</span>, evidence not proof, by Wolfram&rsquo;s own account</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption class="fig__cap">Sources, row by row: Turing;<sup class="fn"><a href="#ref-26"><span class="k-sr">source </span>26</a></sup> Cook;<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup> Neary &amp; Woods;<sup class="fn"><a href="#ref-17"><span class="k-sr">source </span>17</a></sup> Gajardo et al. and Wikipedia;<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a><span aria-hidden="true">,</span><a href="#ref-28"><span class="k-sr">source </span>28</a></sup> Lucas&rsquo;s theorem;<sup class="fn"><a href="#ref-15"><span class="k-sr">source </span>15</a></sup> Israeli &amp; Goldenfeld;<sup class="fn"><a href="#ref-22"><span class="k-sr">source </span>22</a><span aria-hidden="true">,</span><a href="#ref-23"><span class="k-sr">source </span>23</a></sup> Gajardo et al.;<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a></sup> Rule 30 Prizes;<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> NKS section 12.4.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></figcaption>
+        </figure>
+        <div class="prose">
+          <p><strong>So why can&rsquo;t a supercomputer skip ahead?</strong> Sometimes it can: a formula, a symmetry or a coarse view is a shortcut, and science is the hunt for them.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a><span aria-hidden="true">,</span><a href="#ref-22"><span class="k-sr">source </span>22</a></sup> For some systems we have proof that certain questions about the future can&rsquo;t be answered by any algorithm.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a><span aria-hidden="true">,</span><a href="#ref-26"><span class="k-sr">source </span>26</a><span aria-hidden="true">,</span><a href="#ref-27"><span class="k-sr">source </span>27</a></sup> For most of the rest, including rule 30, &ldquo;you have to run it&rdquo; is a well-supported suspicion, not a theorem.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-9"><span class="k-sr">source </span>9</a></sup> That gap is the interesting part. It is why the ant&rsquo;s highway, the nest&rsquo;s pillars and the crowd&rsquo;s verdict still surprise us: nobody sees them coming from the rule alone.<sup class="fn"><a href="#ref-27"><span class="k-sr">source </span>27</a><span aria-hidden="true">,</span><a href="#ref-29"><span class="k-sr">source </span>29</a></sup></p>
+        </div>
+      </section>
+
+      <section class="back" id="methods" aria-labelledby="methods-h">
+        <h2 class="k-eyebrow" id="methods-h">How we know</h2>
+        <div class="prose">
+          <p>kaaro read each numbered source in December 2026: the full text where it was open (Wolfram&rsquo;s 1985 paper, NKS chapter 12 sections 2, 4, 6, 8 and 9 and the section 6 notes, Cook, Neary &amp; Woods, both Israeli &amp; Goldenfeld preprints, Gajardo et al., Aaronson, Gray, Shalizi, Turing, Khuong et al.) and the abstract otherwise (Bauer et al., Zwirn &amp; Delahaye, Gorard). NKS page numbers are from the online edition and its section PDFs; where a passage sits across a page break we give both pages. Quotes are verbatim.</p>
+          <p>A footnote marked <b>R</b> means from the research file, unverified: the claim came from the brief or general knowledge and no source we opened confirms it. Two things are R here: the gloss that P-complete problems are believed to resist parallel speed-ups, and the court case details.</p>
+          <p>Two figures that look different but aren&rsquo;t in conflict: Gajardo et al. say the highway starts after &ldquo;about 10,000&rdquo; steps; Wikipedia says 9,977; our simulation detects it from step 9,976 counting from zero. We show all three rather than pick one. We could not open Wolfram&rsquo;s 1984 <i>Physica D</i> paper on the four classes, so the classes are cited from NKS page 231 instead. The rule 30 &ldquo;about n&sup2;&rdquo; and &ldquo;first billion steps&rdquo; figures are Wolfram&rsquo;s own.</p>
+          <p>All three interactives are real simulations of the stated rules, not models of physical data. Nothing on this page loads anything from another site.</p>
+        </div>
+      </section>
+      <section class="back" id="sources" aria-labelledby="sources-h">
+        <h2 class="k-eyebrow" id="sources-h">Sources</h2>
+        <ol class="sources">
+          <li id="ref-1">Wolfram, S. (1985). <a href="https://doi.org/10.1103/PhysRevLett.54.735" rel="noopener">Undecidability and intractability in theoretical physics</a>. <i>Physical Review Letters</i> 54, 735. <span class="src-host">doi:10.1103/PhysRevLett.54.735 · full text read (author copy, content.wolfram.com)</span></li>
+          <li id="ref-2">Wolfram, S. (2002). <a href="https://www.wolframscience.com/nks/p737--computational-irreducibility/" rel="noopener"><i>A New Kind of Science</i>, ch. 12, sec. 6: Computational Irreducibility</a>, pp. 737&ndash;750. Wolfram Media. <span class="src-host">full text read, wolframscience.com and section PDF</span></li>
+          <li id="ref-3">Wolfram, S. (2002). <a href="https://www.wolframscience.com/nks/p716--outline-of-the-principle/" rel="noopener"><i>NKS</i>, ch. 12, sec. 2: Outline of the Principle</a>, pp. 716&ndash;717. <span class="src-host">wolframscience.com</span></li>
+          <li id="ref-4">Wolfram, S. (2002). <a href="https://files.wolframcdn.com/pub/www.wolframscience.com/nks/nks-ch12-sec4.pdf" rel="noopener"><i>NKS</i>, ch. 12, sec. 4: The Validity of the Principle</a>, from p. 726. <span class="src-host">section PDF</span></li>
+          <li id="ref-5">Wolfram, S. (2002). <a href="https://files.wolframcdn.com/pub/www.wolframscience.com/nks/nks-ch12-sec8.pdf" rel="noopener"><i>NKS</i>, ch. 12, sec. 8: Undecidability and Intractability</a>, from p. 753. <span class="src-host">section PDF</span></li>
+          <li id="ref-6">Wolfram, S. (2002). <a href="https://files.wolframcdn.com/pub/www.wolframscience.com/nks/nks-ch12-sec9.pdf" rel="noopener"><i>NKS</i>, ch. 12, sec. 9: Implications for Mathematics and Its Foundations</a>, from p. 772. <span class="src-host">section PDF</span></li>
+          <li id="ref-7">Wolfram, S. (2002). <a href="https://www.wolframscience.com/nks/notes-12-6--history-of-computational-irreducibility/" rel="noopener"><i>NKS</i> notes for ch. 12 sec. 6</a>: history of computational irreducibility (p. 1132), amount of computation (p. 1133), formulas (p. 1134). <span class="src-host">wolframscience.com</span></li>
+          <li id="ref-8">Wolfram, S. (2002). <a href="https://www.wolframscience.com/nks/p231--four-classes-of-behavior/" rel="noopener"><i>NKS</i>, ch. 6: Four Classes of Behavior</a>, p. 231. <span class="src-host">wolframscience.com</span></li>
+          <li id="ref-9">Wolfram, S. (2019). <a href="https://writings.stephenwolfram.com/2019/10/announcing-the-rule-30-prizes/" rel="noopener">Announcing the Rule 30 Prizes</a>. <span class="src-host">writings.stephenwolfram.com</span></li>
+          <li id="ref-10">Wolfram, S. (2017). <a href="https://writings.stephenwolfram.com/2017/05/a-new-kind-of-science-a-15-year-view/" rel="noopener">A New Kind of Science: A 15-Year View</a>. <span class="src-host">writings.stephenwolfram.com</span></li>
+          <li id="ref-11">Wolfram, S. (2022). <a href="https://writings.stephenwolfram.com/2022/03/the-physicalization-of-metamathematics-and-its-implications-for-the-foundations-of-mathematics/" rel="noopener">The Physicalization of Metamathematics and Its Implications for the Foundations of Mathematics</a>. <span class="src-host">writings.stephenwolfram.com</span></li>
+          <li id="ref-12">Wolfram, S. (2011). <a href="https://www.stephenwolfram.com/questions/2011/11/03/computational-irreducibility-is-like-prime-numbers-in-a-sense-right-so-as-long-as-it-has-pockets-of-reducibility-it-is-not-the-fundamentally-irreducible-thing-its-not-the-universe-thats-comput/" rel="noopener">Q&amp;A: Computational irreducibility is like prime numbers in a sense, right?</a> <span class="src-host">stephenwolfram.com</span></li>
+          <li id="ref-13">Wolfram, S. (1984). <a href="https://stephenwolfram.com/publications/academic/random-sequence-generation-cellular-automata.pdf" rel="noopener">Geometry of binomial coefficients</a>. <i>American Mathematical Monthly</i> 91(9), 566&ndash;571. <span class="src-host">full text read (author copy; the file name on the server says otherwise)</span></li>
+          <li id="ref-14"><a href="https://en.wikipedia.org/wiki/Rule_90" rel="noopener">Rule 90</a>. Wikipedia, read December 2026. <span class="src-host">encyclopedia; used only for the XOR / Pascal mod 2 link</span></li>
+          <li id="ref-15"><a href="https://en.wikipedia.org/wiki/Lucas%27s_theorem" rel="noopener">Lucas&rsquo;s theorem</a>. Wikipedia, read December 2026. <span class="src-host">encyclopedia; a standard result</span></li>
+          <li id="ref-16">Cook, M. (2004). <a href="https://wpmedia.wolfram.com/sites/13/2018/02/15-1-1.pdf" rel="noopener">Universality in elementary cellular automata</a>. <i>Complex Systems</i> 15(1), 1&ndash;40. <span class="src-host">full text read (journal PDF)</span></li>
+          <li id="ref-17">Neary, T. &amp; Woods, D. (2006). <a href="https://doi.org/10.1007/11786986_13" rel="noopener">P-completeness of cellular automaton Rule 110</a>. ICALP 2006, LNCS 4051. <span class="src-host">doi:10.1007/11786986_13 · author copy read (dna.hamilton.ie)</span></li>
+          <li id="ref-18"><a href="https://en.wikipedia.org/wiki/Rule_110" rel="noopener">Rule 110</a>, History section. Wikipedia, read December 2026. <span class="src-host">encyclopedia; secondary account</span></li>
+          <li id="ref-19">Shalizi, C. R. (2002, revised later). <a href="http://bactra.org/reviews/wolfram/" rel="noopener">Review of <i>A New Kind of Science</i></a>. <span class="src-host">bactra.org</span></li>
+          <li id="ref-20">Gray, L. (2003). <a href="https://www.ams.org/notices/200302/fea-gray.pdf" rel="noopener">A mathematician looks at Wolfram&rsquo;s <i>New Kind of Science</i></a>. <i>Notices of the AMS</i> 50(2), 200&ndash;211. <span class="src-host">full text read</span></li>
+          <li id="ref-21">Aaronson, S. (2002). <a href="https://arxiv.org/abs/quant-ph/0206089" rel="noopener">Book review: <i>A New Kind of Science</i></a>. arXiv:quant-ph/0206089. <span class="src-host">full text read</span></li>
+          <li id="ref-22">Israeli, N. &amp; Goldenfeld, N. (2004). <a href="https://arxiv.org/abs/nlin/0309047" rel="noopener">On computational irreducibility and the predictability of complex physical systems</a>. arXiv:nlin/0309047. <span class="src-host">full text read; journal version not checked</span></li>
+          <li id="ref-23">Israeli, N. &amp; Goldenfeld, N. (2006). <a href="https://arxiv.org/abs/nlin/0508033" rel="noopener">Coarse-graining of cellular automata, emergence, and the predictability of complex systems</a>. arXiv:nlin/0508033. <span class="src-host">full text read; journal version not checked</span></li>
+          <li id="ref-24">Zwirn, H. &amp; Delahaye, J.-P. (2011). <a href="https://doi.org/10.48550/arXiv.1111.4121" rel="noopener">Unpredictability and computational irreducibility</a>. arXiv:1111.4121. <span class="src-host">abstract read</span></li>
+          <li id="ref-25">Gorard, J. (2023). <a href="https://arxiv.org/abs/2301.04690" rel="noopener">A functorial perspective on (multi)computational irreducibility</a>. arXiv:2301.04690. <span class="src-host">abstract read</span></li>
+          <li id="ref-26">Turing, A. M. (1936). <a href="https://doi.org/10.1112/plms/s2-42.1.230" rel="noopener">On computable numbers, with an application to the Entscheidungsproblem</a>. <i>Proc. London Math. Soc.</i> s2-42, 230&ndash;265. <span class="src-host">full text read (copy at cs.virginia.edu)</span></li>
+          <li id="ref-27">Gajardo, A., Moreira, A. &amp; Goles, E. (2002). <a href="https://doi.org/10.1016/S0166-218X(00)00334-6" rel="noopener">Complexity of Langton&rsquo;s ant</a>. <i>Discrete Applied Mathematics</i> 117, 41&ndash;50. <span class="src-host">full text read, arXiv:nlin/0306022</span></li>
+          <li id="ref-28"><a href="https://en.wikipedia.org/wiki/Langton%27s_ant" rel="noopener">Langton&rsquo;s ant</a>. Wikipedia, read December 2026. <span class="src-host">encyclopedia; used for 9,977, the 104-step period and the unbounded-path theorem (Bunimovich &amp; Troubetzkoy 1992, not opened)</span></li>
+          <li id="ref-29">Khuong, A. et al. (2016). <a href="https://doi.org/10.1073/pnas.1509829113" rel="noopener">Stigmergic construction and topochemical information shape ant nest architecture</a>. <i>PNAS</i> 113(5), 1303&ndash;1308. <span class="src-host">open access, PMC4747701</span></li>
+          <li id="ref-30">Jumper, J. et al. (2021). <a href="https://doi.org/10.1038/s41586-021-03819-2" rel="noopener">Highly accurate protein structure prediction with AlphaFold</a>. <i>Nature</i> 596, 583&ndash;589. <span class="src-host">open access, PMC8371605</span></li>
+          <li id="ref-31">Bauer, P., Thorpe, A. &amp; Brunet, G. (2015). <a href="https://doi.org/10.1038/nature14956" rel="noopener">The quiet revolution of numerical weather prediction</a>. <i>Nature</i> 525, 47&ndash;55. <span class="src-host">abstract read</span></li>
+          <li id="ref-32">Springel, V. et al. (2005). <a href="https://arxiv.org/abs/astro-ph/0504097" rel="noopener">Simulating the joint evolution of quasars, galaxies and their large-scale distribution</a>. <i>Nature</i> 435. <span class="src-host">full text read, arXiv:astro-ph/0504097</span></li>
+          <li id="ref-R" class="sources__r"><b>R</b> &mdash; from the research file, unverified: the research brief for this episode (December 2026) or general knowledge, with no source we opened that confirms it. Used for the gloss on P-completeness and parallel speed-ups, and the court case details in the rule 110 box.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+  <footer class="foot">
+    <p class="k-mono"><a href="../">I wonder why</a> <span aria-hidden="true">·</span> episode 05 <span aria-hidden="true">·</span> by kaaro <span aria-hidden="true">·</span> <a href="https://github.com/karx/i-wonder-why">source</a></p>
+    <p class="foot__next">Back to the emergence chapter: <a href="../ants/">the ants</a></p>
+  </footer>
+</body>
+</html>

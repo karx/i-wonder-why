@@ -1,0 +1,26 @@
+/* Episode 03 · birds. Episode-only styles; shared look lives in ../css. */
+.hero__lines { position: absolute; right: var(--k-s5); top: var(--k-s16); width: 180px; height: 120px; }
+.hero__lines i { position: absolute; left: 0; right: 0; border: 1px solid var(--k-border-strong); border-bottom: 0; height: 100%; }
+.hero__lines i:nth-child(1) { top: 0; } .hero__lines i:nth-child(2) { top: 24px; left: 18px; right: 18px; border-color: var(--k-select); }
+.hero__lines i:nth-child(3) { top: 48px; left: 36px; right: 36px; border-color: var(--k-label); } .hero__lines i:nth-child(4) { top: 72px; left: 54px; right: 54px; border-color: var(--k-data); }
+.hero__lines i { border-radius: 50% 50% 0 0 / 100% 100% 0 0 !important; }
+.hero__lines b { position: absolute; width: 14px; height: 14px; background: var(--k-accent); top: 16px; left: 30px; transform: rotate(45deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero__lines b { animation: ep3-fly 6s var(--k-ease) infinite alternate; }
+  @keyframes ep3-fly { from { transform: translate(0, 0) rotate(45deg); } to { transform: translate(120px, 40px) rotate(45deg); } }
+}
+@media (max-width: 900px) { .hero__lines { position: relative; right: auto; top: auto; margin-top: var(--k-s8); width: 150px; height: 100px; } }
+.thesis { margin-top: var(--k-s6); max-width: 70ch; border: 1px solid var(--k-select); border-left-width: 3px; padding: var(--k-s4) var(--k-s5); font: 400 var(--k-fs-lg)/1.55 var(--k-serif); color: var(--k-body); }
+.thesis .k-eyebrow { display: block; color: var(--k-select); margin-bottom: var(--k-s1); }
+.thesis--end { margin-top: var(--k-s6); }
+.open { margin: var(--k-s5) 0 0; padding-left: 1.1em; display: grid; gap: var(--k-s3); }
+.pd__map, .mf__map { width: 100%; height: auto; background: #000; border: 1px solid var(--k-border); touch-action: manipulation; cursor: crosshair; }
+.pd__map { aspect-ratio: 900 / 560; cursor: default; }
+.mf__map { aspect-ratio: 2 / 1; }
+.mf__meter dd { font-variant-numeric: tabular-nums; }
+.mf__legend { margin-bottom: var(--k-s2); grid-column: 1 / -1; }
+#mf-coil { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.rp { display: grid; grid-template-columns: minmax(200px, 360px) 1fr; gap: var(--k-s6); align-items: start; }
+@media (max-width: 680px) { .rp { grid-template-columns: 1fr; } .rp__eye { max-width: 300px; margin: 0 auto; } }
+.rp__eye { width: 100%; height: auto; aspect-ratio: 1; background: #000; border: 1px solid var(--k-border); }
+.rp__side { display: grid; gap: var(--k-s4); }

@@ -9,6 +9,7 @@ Each episode starts from one plain "I wonder…" question, answers it with numbe
 | # | Question | Status |
 | --- | --- | --- |
 | 01 | [Who owns the world's ports?](ports/) | Published |
+| 04 | [Why do people act so differently in a group than alone?](crowds/) | In review |
 
 ## Framing rules
 

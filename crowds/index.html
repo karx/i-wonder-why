@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Why do people act so differently in a group? · I wonder why, episode 04 · kaaro</title>
+  <meta name="description" content="I wonder why people behave completely differently in a group than they do alone. Copying, cascades, crowds that get wiser or dumber, tipping points, masks and uniforms, and a network you can poke.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="kaaro">
+  <link rel="canonical" href="https://karx.github.io/i-wonder-why/crowds/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="I wonder why · kaaro">
+  <meta property="og:title" content="I wonder why people behave completely differently in a group than they do alone.">
+  <meta property="og:description" content="Nobody in a crowd is steering it. Copying, cascades, tipping points and masks, with a toy network you can poke.">
+  <meta property="og:url" content="https://karx.github.io/i-wonder-why/crowds/">
+  <meta property="og:image" content="https://karx.github.io/i-wonder-why/assets/og/ep04-crowds.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Black poster: I wonder why people behave completely differently in a group than they do alone. A small network of dots, some lit orange.">
+  <meta property="article:author" content="kaaro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I wonder why people behave completely differently in a group than they do alone.">
+  <meta name="twitter:description" content="Nobody in a crowd is steering it. A toy network you can poke, and the research behind it.">
+  <meta name="twitter:image" content="https://karx.github.io/i-wonder-why/assets/og/ep04-crowds.png">
+  <meta name="twitter:image:alt" content="Poster: I wonder why people behave completely differently in a group than they do alone.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/story.css">
+  <link rel="stylesheet" href="ep04.css">
+  <script type="module" src="ep04.js"></script>
+</head>
+<body>
+  <a class="k-skip" href="#story">Skip to the story</a>
+  <header class="tb">
+    <a class="tb__brand" href="../"><span class="tb__kaaro">kaaro</span><span class="tb__slash" aria-hidden="true">/</span><span>i wonder why</span><span class="k-sr">, series home</span></a>
+    <span class="tb__ep k-mono" aria-hidden="true">EP 04 · CROWDS</span>
+    <nav class="tb__nav" aria-label="Questions in this episode">
+      <a href="#mind">Mind</a><a href="#copy">Copy</a><a href="#hits">Hits</a><a href="#wise">Wise</a><a href="#tip">Tip</a><a href="#masks">Masks</a><a href="#sources">Sources</a>
+    </nav>
+    <div class="tb__progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
+
+  <main id="story">
+    <article>
+      <header class="hero" id="top">
+        <p class="k-eyebrow hero__eyebrow">I wonder <span aria-hidden="true">·</span> Episode 04</p>
+        <h1 class="hero__title hero__title--long">I wonder why people behave completely differently in a group than they <span class="hero__hl">do alone.</span></h1>
+        <p class="hero__dek">You laugh louder at a show, clap because others clap, pick the busy restaurant over the empty one. Nobody told you to. Here is what the research says is going on, from economics, network science and social psychology, and where it still argues with itself.</p>
+        <p class="hero__byline k-mono">by <a href="https://github.com/karx">kaaro</a> <span aria-hidden="true">·</span> <span id="readtime">12 min read</span> <span aria-hidden="true">·</span> <time datetime="2026-12">December 2026</time> <span aria-hidden="true">·</span> 2 things to poke</p>
+        <div class="hero__net" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <aside class="thesis" aria-labelledby="thesis-h">
+          <h2 class="k-eyebrow" id="thesis-h">The emergence thread</h2>
+          <p><strong>Local rules plus interaction produce global structure nobody designed.</strong> Each person follows a small rule about the few people near them; the stampede, the hit song or the new norm is the sum. The group doesn&rsquo;t know it&rsquo;s persuading.</p>
+        </aside>
+        <aside class="tldr" aria-labelledby="tldr-h">
+          <h2 class="k-eyebrow" id="tldr-h">The short version</h2>
+          <ul>
+            <li><strong>Copying is often rational.</strong> When others&rsquo; choices carry information, following them can be the smart move, and that is exactly how whole lines of people lock onto the wrong answer.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></li>
+            <li><strong>Who listens to whom matters more than who is in the room.</strong> In one experiment, sharing guesses in an equal network made crowds more accurate; with one central person, the crowd drifted toward that person.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup></li>
+            <li><strong>&ldquo;Losing yourself in the crowd&rdquo; is mostly a myth.</strong> A meta-analysis found anonymous people in groups follow the group&rsquo;s own norms more, not fewer.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></li>
+          </ul>
+        </aside>
+      </header>
+
+      <!-- 1 ─────────── module: emergence (portable) -->
+      <section class="q" id="mind" data-module="emergence" aria-labelledby="mind-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">01</p>
+        <h2 class="q__title" id="mind-h"><span class="q__iw">I wonder&hellip;</span> does a crowd have a mind of its own?</h2>
+        <div class="prose">
+          <p>Not a mind, but something that looks like one from outside. Robert Goldstone, Michael Roberts and Todd Gureckis put it this way: just as neurons connect into thoughts no single neuron has, people &ldquo;spontaneously organize themselves into groups to create emergent organizations that no individual may intend, comprehend, or even perceive.&rdquo;<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></p>
+          <p>Their lab ran groups of people through networked games, letting participants choose where to forage for resources or copy each other&rsquo;s solutions, and paired them with agent-based computer models. The group-level patterns they report, population waves, bandwagon effects, spontaneous specialization, came from a trade-off every individual faces: explore on your own, or exploit what a neighbour has already found.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">An older idea, a newer method</span> The &ldquo;crowd mind&rdquo; is usually traced to Gustave Le Bon&rsquo;s <i>The Crowd</i> (1895), which described crowds as irrational and suggestible.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> The modern view keeps the surprise but drops the mysticism: there is no group mind, only many small rules interacting.</p>
+        </div>
+      </section>
+
+      <!-- 2 ─────────── module: cascades (portable) -->
+      <section class="q" id="copy" data-module="cascades" aria-labelledby="copy-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">02</p>
+        <h2 class="q__title" id="copy-h"><span class="q__iw">I wonder&hellip;</span> why do we copy the people ahead of us, even when we have our own hunch?</h2>
+        <div class="prose">
+          <p>Because the people ahead of you know things you don&rsquo;t. In 1992 the economists Sushil Bikhchandani, David Hirshleifer and Ivo Welch defined an <em>informational cascade</em>: the point where it is optimal for someone, having watched the people ahead, to follow them regardless of their own private information.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+          <p>The catch is in the word &ldquo;regardless.&rdquo; Once a cascade starts, later choices stop revealing anything new; everyone is just echoing the first few. Their paper uses this to explain two things at once: why behaviour is so uniform locally, and why mass behaviour is so <em>fragile</em>, liable to flip on a small shock.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+        </div>
+
+        <figure class="fig" id="fig-line" data-claims="caption" aria-labelledby="fig-line-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 1 of 2 <span aria-hidden="true">·</span> toy model</p>
+            <h3 class="fig__title" id="fig-line-h">A line of people choosing between two restaurants</h3>
+          </div>
+          <p class="fig__lede">Each person gets a private hunch about which restaurant is better, right with the chance you set, and sees what everyone ahead chose. Rule: if one restaurant leads by two or more choices, copy the crowd; otherwise follow your hunch.</p>
+          <div class="ctrls">
+            <div class="ctrl"><label class="ctrl__l" for="ln-p">How good are the hunches?</label><output class="k-data" id="ln-p-v" for="ln-p">65%</output><input type="range" id="ln-p" min="51" max="95" step="1" value="65" aria-describedby="ln-read"></div>
+          </div>
+          <div class="fig__row"><button class="k-btn k-btn--accent" type="button" id="ln-new">New line of people</button></div>
+          <ol class="line" id="ln-row" aria-label="The line, in order. Each person: their hunch, then their choice."></ol>
+          <p class="line__key k-mono" aria-hidden="true"><span class="lk lk--good">G</span> the better restaurant <span class="lk lk--bad">B</span> the worse one <span class="lk lk--casc">&#9646;</span> copied the crowd</p>
+          <p class="fig__verdict" id="ln-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">A toy version of the cascade logic in Bikhchandani, Hirshleifer &amp; Welch (1992), with a tie-break of &ldquo;follow your own hunch.&rdquo;<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> It illustrates the mechanism; it is not data. Twenty people per line; every draw is random.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 3 ─────────── module: hits -->
+      <section class="q" id="hits" data-module="hits" aria-labelledby="hits-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">03</p>
+        <h2 class="q__title" id="hits-h"><span class="q__iw">I wonder&hellip;</span> are hit songs just better songs?</h2>
+        <div class="prose">
+          <p>Only partly. In 2006 Matthew Salganik, Peter Dodds and Duncan Watts built an online &ldquo;music market&rdquo; in which 14,341 participants listened to and downloaded songs by unknown bands.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> The trick was that they ran it as parallel universes: one group saw no popularity information, and the social-influence group was split into eight independent &ldquo;worlds,&rdquo; each seeing only its own download counts.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup></p>
+          <p>Same 48 songs, same starting point of zero downloads, statistically identical people.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> Yet stronger social signals made success both more unequal and less predictable. &ldquo;The best songs rarely did poorly, and the worst rarely did well, but any other result was possible.&rdquo;<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">Why this matters</span> A hit, in this experiment, was partly a cascade that happened to start in one world and not another. Asking the people who made it happen would not reveal why; each of them just clicked on what looked popular.</p>
+        </div>
+      </section>
+
+      <!-- 4 ─────────── module: crowd wisdom (portable; hosts the network sim) -->
+      <section class="q" id="wise" data-module="wisdom" aria-labelledby="wise-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">04</p>
+        <h2 class="q__title" id="wise-h"><span class="q__iw">I wonder&hellip;</span> does talking it over make a group smarter or dumber?</h2>
+        <div class="prose">
+          <p>Both answers have been published in the same journal. The &ldquo;wisdom of crowds&rdquo; goes back to Francis Galton, writing in <i>Nature</i> in 1907: the middle of many independent guesses tends to beat most of the guessers.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> The classic condition is independence. Mathematically, the crowd&rsquo;s error equals the average individual error minus the crowd&rsquo;s diversity, so anything that shrinks diversity without fixing individual errors hurts.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></p>
+          <p>In 2011 Jan Lorenz, Heiko Rauhut, Frank Schweitzer and Dirk Helbing tested this with 144 people answering factual questions over five rounds. When people saw the average or all of the others&rsquo; answers, their guesses converged, but the group got no more accurate, the truth drifted to the edge of the range, and people grew more confident anyway.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></p>
+          <p>In 2017 Joshua Becker, Devon Brackbill and Damon Centola got the opposite result, and showed why the network matters.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> They recruited 1,360 people online. Each 40-person network saw a picture prompt and gave three estimates: one alone, then two after seeing the average of their own network neighbours.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> In <em>decentralized</em> networks, where everyone had the same number of ties, the spread of guesses fell 43% between rounds 1 and 3, individual error fell 23%, and the group&rsquo;s median error fell 12% and its mean error 10%.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> In <em>centralized</em> networks, one highly connected member dominated: the group improved if that person happened to be on the side of the truth, and got worse if not.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">Two results that don&rsquo;t agree</span> Lorenz et al. found influence undermines crowd wisdom;<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup> Becker et al. found it improves it in equal networks.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> We don&rsquo;t pick a winner. The designs differ: Lorenz&rsquo;s subjects saw the average or the full set of everyone&rsquo;s answers; Becker&rsquo;s saw only their network neighbours&rsquo; average.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> Becker et al. also found that people who started out more accurate revised less (correlation 0.41), which by itself pulls the group toward the better guesses.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> A second count to be careful with: the paper recruited 1,360 people, but its revision analysis covers 1,040 subjects in the network conditions; we report both rather than one.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup></p>
+        </div>
+
+        <figure class="fig fig--net" id="fig-net" data-claims="caption" aria-labelledby="fig-net-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 2 of 2 <span aria-hidden="true">·</span> toy model, not a replication</p>
+            <h3 class="fig__title" id="fig-net-h">Wire up a crowd and watch what it decides</h3>
+          </div>
+          <fieldset class="seg seg--2" id="nw-mode">
+            <legend class="k-sr">What the crowd is doing</legend>
+            <label><input type="radio" name="nwmode" value="guess" checked><span>Guessing a number together</span></label>
+            <label><input type="radio" name="nwmode" value="tip"><span>Joining a trend</span></label>
+          </fieldset>
+          <fieldset class="seg seg--3" id="nw-struct">
+            <legend class="k-sr">Who listens to whom</legend>
+            <label><input type="radio" name="nwstruct" value="equal" checked><span>Everyone equal</span></label>
+            <label><input type="radio" name="nwstruct" value="hub"><span>One hub</span></label>
+            <label><input type="radio" name="nwstruct" value="clusters"><span>Tight clusters</span></label>
+          </fieldset>
+          <div class="ctrls">
+            <div class="ctrl"><label class="ctrl__l" for="nw-rewire">Random shortcuts</label><output class="k-data" id="nw-rewire-v" for="nw-rewire">10%</output><input type="range" id="nw-rewire" min="0" max="100" step="5" value="10"></div>
+            <div class="ctrl" data-for="guess"><label class="ctrl__l" for="nw-self">Stick to your own guess</label><output class="k-data" id="nw-self-v" for="nw-self">50%</output><input type="range" id="nw-self" min="0" max="95" step="5" value="50"></div>
+            <div class="ctrl" data-for="guess"><label class="ctrl__l" for="nw-open">Open-mindedness</label><output class="k-data" id="nw-open-v" for="nw-open">any</output><input type="range" id="nw-open" min="10" max="100" step="5" value="100"></div>
+            <div class="ctrl" data-for="tip"><label class="ctrl__l" for="nw-th">Friends needed before you join</label><output class="k-data" id="nw-th-v" for="nw-th">30%</output><input type="range" id="nw-th" min="5" max="80" step="5" value="30"></div>
+            <div class="ctrl" data-for="tip"><label class="ctrl__l" for="nw-seed">Early adopters</label><output class="k-data" id="nw-seed-v" for="nw-seed">2</output><input type="range" id="nw-seed" min="1" max="15" step="1" value="2"></div>
+          </div>
+          <div class="fig__row">
+            <button class="k-btn" type="button" id="nw-leader" aria-pressed="false">Loud leader: off</button>
+            <button class="k-btn k-btn--accent" type="button" id="nw-play">Play</button>
+            <button class="k-btn" type="button" id="nw-step">Step one round</button>
+            <button class="k-btn" type="button" id="nw-reset">New crowd</button>
+          </div>
+          <div class="net">
+            <canvas class="net__cv" id="nw-cv" width="600" height="600" role="img" aria-label="Network of 40 people. The text summary below describes the current state."></canvas>
+            <div class="net__side">
+              <canvas class="net__strip" id="nw-strip" width="600" height="120" aria-hidden="true"></canvas>
+              <dl class="meter" id="nw-meter">
+                <div><dt id="nw-m1-l">Round</dt><dd class="k-data" id="nw-m1">0</dd></div>
+                <div><dt id="nw-m2-l">Median off by</dt><dd class="k-data" id="nw-m2"></dd></div>
+                <div><dt id="nw-m3-l">Spread</dt><dd class="k-data" id="nw-m3"></dd></div>
+              </dl>
+              <p class="net__key k-mono" id="nw-key" aria-hidden="true"></p>
+            </div>
+          </div>
+          <p class="fig__verdict" id="nw-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">A toy model, not a replication. Forty people, as in each network of Becker, Brackbill &amp; Centola (2017);<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> &ldquo;guessing&rdquo; uses the averaging rule they analyse (the DeGroot model): your next guess is a weighted mix of your own and your neighbours&rsquo; average.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> Starting guesses are random draws around a true value of 1,000, and the loud leader is set to guess far too high and never budge; both are our assumptions. &ldquo;Open-mindedness&rdquo; (ignore neighbours whose guess is too far from yours) is our addition to show how crowds split. &ldquo;Joining a trend&rdquo; uses Granovetter&rsquo;s threshold rule: join once enough of your friends have.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> The shapes are invented for illustration; real networks are messier.</figcaption>
+        </figure>
+      </section>
+
+      <!-- 5 ─────────── module: tipping (portable) -->
+      <section class="q" id="tip" data-module="tipping" aria-labelledby="tip-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">05</p>
+        <h2 class="q__title" id="tip-h"><span class="q__iw">I wonder&hellip;</span> how can one extra person tip a whole room?</h2>
+        <div class="prose">
+          <p>In 1978 the sociologist Mark Granovetter proposed that each of us has a <em>threshold</em>: the number or share of others who must act before we will. Start from a distribution of thresholds and you can calculate how many people end up acting. His warning: &ldquo;Groups with similar average preferences may generate very different results; hence it is hazardous to infer individual dispositions from aggregate outcomes.&rdquo;<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> A riot, in other words, does not prove the rioters were unusually angry.</p>
+          <p>Forty years later, Damon Centola, Joshua Becker, Devon Brackbill and Andrea Baronchelli measured a tipping point in the lab. Groups first agreed on a name for a face; then committed confederates pushed a different name. When the committed minority reached roughly 25% of the group, the majority flipped.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup></p>
+          <p>The 2025 picture adds groups to the wiring. Federico Battiston and seven co-authors argue in <i>Nature Human Behaviour</i> that ordinary network models, built from pairs, miss what happens when three or more people interact at once.<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> In &ldquo;higher-order&rdquo; contagion models, group pressure can add to one-to-one influence; when groups push hard, adoption stops creeping and switches abruptly, and there is a range where an idea either spreads widely or dies out depending on how many people start with it: a critical mass.<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a><span aria-hidden="true">,</span><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">How settled is this?</span> The 25% figure is from one well-controlled lab setting; the authors expect the critical mass to vary with the setting.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup> The higher-order paper is a <em>Perspective</em>, a framework and review drawing on models and data such as co-authorship and face-to-face contact records, not a single new experiment on crowds.<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a></sup></p>
+        </div>
+      </section>
+
+      <!-- 6 ─────────── module: masks -->
+      <section class="q" id="masks" data-module="identity" aria-labelledby="masks-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">06</p>
+        <h2 class="q__title" id="masks-h"><span class="q__iw">I wonder&hellip;</span> does wearing a mask or a uniform change how people act?</h2>
+        <div class="prose">
+          <p>The classic answer was <em>deindividuation</em>: anonymity and immersion in a group dissolve the self, and with it self-control. Philip Zimbardo&rsquo;s late-1960s version of the theory made this the standard textbook account,<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> and Ed Diener&rsquo;s work in the 1970s tested it, linking lowered self-awareness, group unity and disinhibited behaviour.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup> A widely retold study by Diener and colleagues watched Halloween trick-or-treaters take extra sweets when they were anonymous and in groups.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>Then the evidence was pooled. Tom Postmes and Russell Spears&rsquo;s 1998 meta-analysis of 60 independent studies found &ldquo;little support&rdquo; either for antinormative behaviour or for a deindividuated state. What predicted behaviour was the norm of the specific situation: groups and individuals conformed <em>more</em> to situation-specific norms when deindividuated.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></p>
+          <p>The alternative is SIDE, the social identity model of deindividuation effects, from Stephen Reicher, Russell Spears and Tom Postmes. The self has levels, personal and group. Anonymity in a group doesn&rsquo;t erase the self; it makes the group identity more salient, and gives members a chance to &ldquo;give full voice to their collective identities.&rdquo;<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> Put a mask on a protester and they become more of a protester, not more of a random vandal.</p>
+        </div>
+        <div class="debate" role="group" aria-labelledby="debate-h">
+          <h3 class="debate__h" id="debate-h">The Stanford Prison Experiment, revisited</h3>
+          <div class="debate__cols">
+            <div class="debate__col"><p class="k-eyebrow">The famous story</p><p>For nearly half a century the study was understood to show that putting people in a toxic role will, on its own, unlock cruelty.<sup class="fn"><a href="#ref-14"><span class="k-sr">source </span>14</a></sup></p></div>
+            <div class="debate__col"><p class="k-eyebrow">What the archive shows</p><p>Thibault Le Texier went through the archives and interviewed 15 participants. He reports demand characteristics, biased and incomplete data, that guards received precise instructions on how to treat prisoners, and that guards weren&rsquo;t told they were subjects.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a></sup> Alexander Haslam, Stephen Reicher and Jay Van Bavel found the experimenters directly encouraged guards to act tough, which fits <em>identity leadership</em> better than role conformity.<sup class="fn"><a href="#ref-14"><span class="k-sr">source </span>14</a></sup></p></div>
+          </div>
+          <p class="debate__foot">Treat it as a demonstration of what leaders can get a group to do, not as evidence that uniforms make monsters.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a><span aria-hidden="true">,</span><a href="#ref-14"><span class="k-sr">source </span>14</a></sup></p>
+        </div>
+      </section>
+
+      <!-- end -->
+      <section class="q q--end" id="end" aria-labelledby="end-h">
+        <h2 class="q__title" id="end-h">So why do we act so differently in a group?</h2>
+        <div class="prose">
+          <p>Because in a group, other people become information and identity at once. We copy when others seem to know more,<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> and whole crowds can lock onto a choice nobody would have picked alone.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> Whether that makes the group wiser or more wrong depends on who listens to whom.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> Enough committed people can tip a norm,<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a><span aria-hidden="true">,</span><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> and anonymity in a crowd mostly makes us more loyal to the group&rsquo;s norms, not lawless.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a><span aria-hidden="true">,</span><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> Nobody in the crowd designs any of it: local rules plus interaction produce the global pattern.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></p>
+        </div>
+      </section>
+
+      <section class="back" id="methods" aria-labelledby="methods-h">
+        <h2 class="k-eyebrow" id="methods-h">How we know</h2>
+        <div class="prose">
+          <p>kaaro read each numbered source in December 2026: the abstract and, where open, the full text. Numbers on this page come from those texts. A footnote marked <b>R</b> means the claim comes from the research brief for this episode or from general knowledge, and we could not open a source that confirms it; treat it as reported, not checked.</p>
+          <p>Where sources conflict (Lorenz vs Becker on whether influence helps crowds; 1,360 recruited vs 1,040 analysed in Becker et al.) both are shown with a note. Both interactives are toy models: they show mechanisms, not measurements, and neither reproduces a published experiment. Nothing on this page loads anything from another site.</p>
+          <p>This episode is one of three on emergence (ants, birds, crowds). Each numbered section stands on its own so it can later move under a shared chapter.</p>
+        </div>
+      </section>
+      <section class="back" id="sources" aria-labelledby="sources-h">
+        <h2 class="k-eyebrow" id="sources-h">Sources</h2>
+        <ol class="sources">
+          <li id="ref-1">Goldstone, R. L., Roberts, M. E. &amp; Gureckis, T. M. (2008). <a href="https://doi.org/10.1111/j.1467-8721.2008.00539.x" rel="noopener">Emergent processes in group behavior</a>. <i>Current Directions in Psychological Science</i> 17(1), 10&ndash;15. <span class="src-host">abstract read at psychologicalscience.org</span></li>
+          <li id="ref-2">Bikhchandani, S., Hirshleifer, D. &amp; Welch, I. (1992). <a href="https://doi.org/10.1086/261849" rel="noopener">A theory of fads, fashion, custom, and cultural change as informational cascades</a>. <i>Journal of Political Economy</i> 100(5), 992&ndash;1026. <span class="src-host">abstract read at RePEc</span></li>
+          <li id="ref-3">Salganik, M. J., Dodds, P. S. &amp; Watts, D. J. (2006). <a href="https://doi.org/10.1126/science.1121066" rel="noopener">Experimental study of inequality and unpredictability in an artificial cultural market</a>. <i>Science</i> 311(5762), 854&ndash;856. <span class="src-host">full text read (author copy, princeton.edu)</span></li>
+          <li id="ref-4">Lorenz, J., Rauhut, H., Schweitzer, F. &amp; Helbing, D. (2011). <a href="https://doi.org/10.1073/pnas.1008636108" rel="noopener">How social influence can undermine the wisdom of crowd effect</a>. <i>PNAS</i> 108(22), 9020&ndash;9025. <span class="src-host">open access, PMC3107299</span></li>
+          <li id="ref-5">Becker, J., Brackbill, D. &amp; Centola, D. (2017). <a href="https://doi.org/10.1073/pnas.1615978114" rel="noopener">Network dynamics of social influence in the wisdom of crowds</a>. <i>PNAS</i> 114(26). <span class="src-host">open access, PMC5495222</span></li>
+          <li id="ref-6">Granovetter, M. (1978). <a href="https://doi.org/10.1086/226707" rel="noopener">Threshold models of collective behavior</a>. <i>American Journal of Sociology</i> 83(6), 1420&ndash;1443. <span class="src-host">abstract read at sociology.stanford.edu</span></li>
+          <li id="ref-7">Centola, D., Becker, J., Brackbill, D. &amp; Baronchelli, A. (2018). <a href="https://doi.org/10.1126/science.aas8827" rel="noopener">Experimental evidence for tipping points in social convention</a>. <i>Science</i> 360(6393), 1116&ndash;1119. <span class="src-host">abstract and editor&rsquo;s summary read</span></li>
+          <li id="ref-8">Battiston, F., Capraro, V., Karimi, F., Lehmann, S., Migliano, A. B., Sadekar, O., S&aacute;nchez, A. &amp; Perc, M. (2025). <a href="https://doi.org/10.1038/s41562-025-02373-5" rel="noopener">Higher-order interactions shape collective human behaviour</a>. <i>Nature Human Behaviour</i> 9, 2441&ndash;2457 (Perspective). <span class="src-host">full text read (author copy, matjazperc.com)</span></li>
+          <li id="ref-9">Iacopini, I., Petri, G., Barrat, A. &amp; Latora, V. (2019). <a href="https://doi.org/10.1038/s41467-019-10431-6" rel="noopener">Simplicial models of social contagion</a>. <i>Nature Communications</i> 10, 2485. <span class="src-host">open access</span></li>
+          <li id="ref-10">Diener, E. (1979). <a href="https://doi.org/10.1037/0022-3514.37.7.1160" rel="noopener">Deindividuation, self-awareness, and disinhibition</a>. <i>Journal of Personality and Social Psychology</i> 37(7), 1160&ndash;1171. <span class="src-host">abstract read</span></li>
+          <li id="ref-11">Postmes, T. &amp; Spears, R. (1998). <a href="https://doi.org/10.1037/0033-2909.123.3.238" rel="noopener">Deindividuation and antinormative behavior: a meta-analysis</a>. <i>Psychological Bulletin</i> 123(3), 238&ndash;259. <span class="src-host">abstract read via OpenAlex</span></li>
+          <li id="ref-12">Reicher, S. D., Spears, R. &amp; Postmes, T. (1995). <a href="https://doi.org/10.1080/14792779443000049" rel="noopener">A social identity model of deindividuation phenomena</a>. <i>European Review of Social Psychology</i> 6(1), 161&ndash;198. <span class="src-host">abstract read at tandfonline.com</span></li>
+          <li id="ref-13">Le Texier, T. (2019). <a href="https://doi.org/10.1037/amp0000401" rel="noopener">Debunking the Stanford Prison Experiment</a>. <i>American Psychologist</i> 74(7), 823&ndash;839. <span class="src-host">abstract read at PubMed</span></li>
+          <li id="ref-14">Haslam, S. A., Reicher, S. D. &amp; Van Bavel, J. J. (2019). <a href="https://doi.org/10.1037/amp0000443" rel="noopener">Rethinking the nature of cruelty: the role of identity leadership in the Stanford Prison Experiment</a>. <i>American Psychologist</i> 74(7), 809&ndash;822. <span class="src-host">abstract read at PubMed</span></li>
+          <li id="ref-R" class="sources__r"><b>R</b> &mdash; from the research file, unverified: the research brief for this episode (December 2026) or general knowledge, with no source we could open to confirm it. Used for Le Bon (1895), Zimbardo&rsquo;s deindividuation theory, and the Halloween study&rsquo;s findings.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+  <footer class="foot">
+    <p class="k-mono"><a href="../">I wonder why</a> <span aria-hidden="true">·</span> episode 04 <span aria-hidden="true">·</span> by kaaro <span aria-hidden="true">·</span> <a href="https://github.com/karx/i-wonder-why">source</a></p>
+    <p class="foot__next">Next: <span class="k-data">how do ants and birds do it?</span></p>
+  </footer>
+</body>
+</html>

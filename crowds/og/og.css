@@ -1,0 +1,6 @@
+h1{font-size:64px;line-height:1;max-width:860px}
+.d{max-width:780px}
+.g{position:absolute;right:72px;bottom:72px;display:grid;grid-template-columns:repeat(3,48px);gap:34px;transform:rotate(-4deg)}
+.g i{width:48px;height:48px;border:1px solid #3a3a14;background:#101008}
+.g i:nth-child(2),.g i:nth-child(4),.g i:nth-child(6),.g i:nth-child(8){background:#ffaa00;border-color:#ffaa00}
+.g i.hub{background:#ff6600;border-color:#ff6600;transform:scale(1.35)}

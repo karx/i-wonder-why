@@ -67,3 +67,8 @@
 /* static direction cue for reduced motion: arrow markers via dash pattern offset */
 .mound[data-time="day"] .mound__flow { stroke: var(--k-accent); }
 .sim__btns #sim-play[aria-pressed="true"] { background: var(--k-card); color: var(--k-select); border-color: var(--k-select); }
+
+/* author's note (personal, not a research claim) */
+.note { margin-top: var(--k-s5); max-width: 60ch; border-left: 2px solid var(--k-accent); padding: var(--k-s2) 0 var(--k-s2) var(--k-s4); }
+.note .k-eyebrow { color: var(--k-accent); }
+.note p { margin-top: var(--k-s2); font: italic 400 var(--k-fs-lg)/1.55 var(--k-serif); }

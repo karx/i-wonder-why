@@ -33,7 +33,7 @@ const tween = (from, to, ms, step) => {
 /* ── 1 · how many ports ──────────────────────────────────────────── */
 (function count() {
   const DEF = {
-    417: 'ports classed physically large or medium in the NGA World Port Index, in one widely used list covering 82 countries.',
+    417: 'ports classed physically large or medium in the NGA World Port Index, in one widely used list. Another count of large and medium ports in the same index gives 550; see the note above.',
     2065: 'ports in 180 countries tracked by the IMF\u2019s PortWatch, which together carry 99% of seaborne trade, about $14 trillion a year.',
     3805: 'ports, shipping facilities and oil terminals in the full NGA World Port Index, across 195 countries and territories (3,807 in another edition).',
     17305: 'seaports in commercial freight directories that merge UN/LOCODE with local harbour lists. Shiportrade alone credits the U.S. with 1,762.',
@@ -80,7 +80,7 @@ const tween = (from, to, ms, step) => {
     harbours: { us: 662, cn: 68, f: v => fmt(v), say: 'The U.S. has nearly ten times as many indexed harbours as China (662 to 68).' },
     share: { us: 9.2, cn: 23.5, f: v => fmt(v, 1) + '%', say: 'Only 9.2% of U.S. harbours are medium or large, against 23.5% of China\u2019s.' },
     teu: { us: 59.71, cn: 299.7, f: v => fmt(v, v < 100 ? 2 : 1) + 'M TEU', say: 'In 2024 China moved 299.7 million TEU, about five times the U.S. total of 59.71 million.' },
-    top8: { us: 0, cn: 6, f: v => v + ' of 8', say: 'Six of the eight busiest container ports in 2025 were Chinese. None were American.' },
+    top8: { us: 0, cn: 6, f: v => v + ' of 8', say: 'Six of the eight busiest container ports in 2025 were Chinese. The other two were Singapore and Busan.' },
   };
   const fills = { us: $('.bar__fill[data-c="us"]'), cn: $('.bar__fill[data-c="cn"]') };
   const vals = { us: $('.bar__val[data-c="us"]'), cn: $('.bar__val[data-c="cn"]') };
@@ -198,7 +198,7 @@ const tween = (from, to, ms, step) => {
     const b = document.createElement('span'); b.className = seen ? 'ok' : 'bad';
     b.textContent = seen ? 'In view. ' : 'Below the horizon. ';
     read.append(b, 'Line of sight reaches ' + fmt(R / NM) + ' nm (' + fmt(R / 1000) + ' km); the target is ' + fmt(dNm(), dNm() < 10 ? 1 : 0) + ' nm away. ' +
-      (seen ? 'A rooftop receiver hears it for free.' : (kind === 'plane' ? 'Only a satellite or another receiver would hear it now.' : 'Hand it to a satellite: on most apps that\u2019s the paid tier.')));
+      (seen ? 'A rooftop receiver hears it for free.' : (kind === 'plane' ? 'Only a satellite or another receiver would hear it now.' : 'Hand it to a satellite: satellite AIS sits behind paid tiers.')));
   }
   function preset(k) {
     const p = PRE[k]; kind = p.kind; rx.value = p.rx; tx.value = txV(p.tx); txExact = p.tx; dd.value = dV(p.d);

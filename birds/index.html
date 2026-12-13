@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Do migrating birds actually know where they&rsquo;re going? · I wonder why, episode 03 · kaaro</title>
+  <meta name="description" content="I wonder if the birds flying for years actually know where they're going. Inherited compass directions, a light-powered magnetic sense in the eye, and a magnetic map that only adults seem to carry. With a magnetic-field explorer to poke.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="kaaro">
+  <link rel="canonical" href="https://karx.github.io/i-wonder-why/birds/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="I wonder why · kaaro">
+  <meta property="og:title" content="I wonder if the birds flying for years actually know where they're going.">
+  <meta property="og:description" content="Young birds fly a direction; old birds read a map. Poke a model magnetic field, fake a bird's location, and watch a light-driven compass in the eye.">
+  <meta property="og:url" content="https://karx.github.io/i-wonder-why/birds/">
+  <meta property="og:image" content="https://karx.github.io/i-wonder-why/assets/og/ep03-birds.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Black poster headed “I wonder if the birds flying for years actually know where they're going.” with field-line arcs and a small orange bird marker.">
+  <meta property="article:author" content="kaaro">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I wonder if the birds flying for years actually know where they're going.">
+  <meta name="twitter:description" content="Young birds fly a direction; old birds read a map. Three things to poke.">
+  <meta name="twitter:image" content="https://karx.github.io/i-wonder-why/assets/og/ep03-birds.png">
+  <meta name="twitter:image:alt" content="Poster: I wonder if the birds flying for years actually know where they're going.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/story.css">
+  <link rel="stylesheet" href="ep03.css">
+  <script type="module" src="ep03.js"></script>
+</head>
+<body>
+  <a class="k-skip" href="#story">Skip to the story</a>
+  <header class="tb">
+    <a class="tb__brand" href="../"><span class="tb__kaaro">kaaro</span><span class="tb__slash" aria-hidden="true">/</span><span>i wonder why</span><span class="k-sr">, series home</span></a>
+    <span class="tb__ep k-mono" aria-hidden="true">EP 03 · BIRDS</span>
+    <nav class="tb__nav" aria-label="Questions in this episode">
+      <a href="#distance">Distance</a><a href="#instinct">Instinct</a><a href="#compass">Compass</a><a href="#map">Map</a><a href="#trick">Trick</a><a href="#unknown">Unknown</a><a href="#sources">Sources</a>
+    </nav>
+    <div class="tb__progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
+
+  <main id="story">
+    <article>
+      <header class="hero" id="top">
+        <p class="k-eyebrow hero__eyebrow">I wonder <span aria-hidden="true">·</span> Episode 03</p>
+        <h1 class="hero__title">I wonder if the birds flying for years actually know where they&rsquo;re <span class="hero__hl">going</span>.</h1>
+        <p class="hero__dek">Short answer: a young bird knows a direction, not a destination. The &ldquo;where&rdquo; seems to be learned, and it may be written in the Earth&rsquo;s magnetic field.</p>
+        <p class="hero__byline k-mono">by <a href="https://github.com/karx">kaaro</a> <span aria-hidden="true">·</span> <span id="readtime">12 min read</span> <span aria-hidden="true">·</span> <time datetime="2026-12">December 2026</time> <span aria-hidden="true">·</span> 3 things to poke</p>
+        <div class="hero__lines" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+        <aside class="tldr" aria-labelledby="tldr-h">
+          <h2 class="k-eyebrow" id="tldr-h">The short version</h2>
+          <ul>
+            <li><strong>First-timers fly a heading they were born with.</strong> Cross two blackcap populations that migrate in different directions and the young pick a direction in between.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup> Move young birds off course and they keep flying the same heading; experienced adults correct.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></li>
+            <li><strong>The compass is probably chemistry in the eye.</strong> Birds sense the tilt of field lines, not north or south polarity,<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> and the leading explanation is a light-triggered radical pair in a cryptochrome protein.<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> Which cryptochrome is still argued over.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a><span aria-hidden="true">,</span><a href="#ref-11"><span class="k-sr">source </span>11</a></sup></li>
+            <li><strong>The map is the open frontier.</strong> Reed warblers sitting still in a coil that fakes another place&rsquo;s magnetic field turn as if they had been moved.<sup class="fn"><a href="#ref-17"><span class="k-sr">source </span>17</a><span aria-hidden="true">,</span><a href="#ref-19"><span class="k-sr">source </span>19</a><span aria-hidden="true">,</span><a href="#ref-20"><span class="k-sr">source </span>20</a></sup></li>
+          </ul>
+        </aside>
+        <p class="thesis" id="thesis"><span class="k-eyebrow">The thread through this chapter</span> Local rules plus interaction produce global structure nobody designed. The bird doesn&rsquo;t know the destination as a place: it follows an inherited heading, then a sense of where the field says it is, and a migration route the size of a continent falls out of that.</p>
+      </header>
+
+      <section class="q" id="distance" aria-labelledby="distance-h" data-module="ep03-distance">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">01</p>
+        <h2 class="q__title" id="distance-h"><span class="q__iw">I wonder&hellip;</span> how far do these birds really fly?</h2>
+        <div class="prose">
+          <p>Some barely stop. Common swifts carrying tiny accelerometer loggers were airborne for more than 99% of the time during their 10-month non-breeding period; some individuals never settled at all, though most had occasional spells of inactivity.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></p>
+          <p>Others go absurdly far. Arctic terns weighing under 125&nbsp;g, tracked with 1.4&nbsp;g geolocators, flew more than 80,000&nbsp;km in a year in some cases, Greenland and Iceland to the Southern Ocean and back.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup> That figure is the top end for some individuals, not an average.<sup class="fn"><a href="#ref-2"><span class="k-sr">source </span>2</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">About &ldquo;for years&rdquo;</span> The question imagines birds flying for years without a break. The tracking data we found supports months aloft for swifts, not years, so that&rsquo;s the claim this page makes.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup> Over a lifetime, of course, these birds repeat the trip again and again, and that repetition turns out to matter.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></p>
+        </div>
+      </section>
+
+      <section class="q" id="instinct" aria-labelledby="instinct-h" data-module="ep03-instinct">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">02</p>
+        <h2 class="q__title" id="instinct-h"><span class="q__iw">I wonder&hellip;</span> how does a young bird know which way to go?</h2>
+        <div class="prose">
+          <p>It doesn&rsquo;t know a place. It knows a heading, and it seems to be inherited. Blackcaps (<i>Sylvia atricapilla</i>) in central Europe split at a migratory divide: some populations head south-west, others south-east. Andreas Helbig hand-raised and cross-bred birds from the two sides. The hybrid young oriented in a direction intermediate between, and significantly different from, both parents; the spread of their choices did not widen, and the trait was not sex-linked.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a></sup></p>
+          <p>The classic field test is older. In a now-classic experiment by A.&nbsp;C. Perdeck, more than 11,000 starlings were flown from the Netherlands to Switzerland during 1955&ndash;1957. Displaced juveniles were later recovered to the south-west, toward Spain, as if they had kept their normal heading from the new starting point. Adults were recovered to the north-west, toward the wintering areas they already knew.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p>Fifty years later, Kasper Thorup and colleagues radio-tracked white-crowned sparrows from small aircraft after moving them 3,700&nbsp;km, from the west coast of North America to the east coast. Adults quickly recognised the displacement and corrected; juveniles kept flying their innate direction.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></p>
+        </div>
+        <figure class="fig" id="fig-perdeck" data-claims="caption" aria-labelledby="fig-perdeck-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 1 of 3</p>
+            <h3 class="fig__title" id="fig-perdeck-h">A direction, or a destination?</h3>
+          </div>
+          <fieldset class="seg seg--2" id="pd-who">
+            <legend class="k-sr">Which bird?</legend>
+            <label><input type="radio" name="pd-who" value="juv" checked><span>First-year bird</span></label>
+            <label><input type="radio" name="pd-who" value="adult"><span>Adult, done it before</span></label>
+          </fieldset>
+          <div class="fig__row">
+            <button class="k-btn k-btn--accent" id="pd-fly" type="button">Displace and release</button>
+            <button class="k-btn" id="pd-reset" type="button">Back to the start</button>
+          </div>
+          <canvas class="pd__map" id="pd-map" width="900" height="560" role="img" aria-label="Schematic map of western Europe. Shows the capture site in the Netherlands, the release site in Switzerland, the usual wintering area in north-west Europe, and the path the chosen bird takes after release. The text below describes the result."></canvas>
+          <p class="fig__verdict" id="pd-read" aria-live="polite"></p>
+          <figcaption class="fig__cap">Schematic of the Perdeck displacement as described by Thorup et al.; paths are drawn, not recovery data, and place markers are approximate.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-R"><span class="k-sr">source </span>R</a></sup> The general rule, juveniles hold a heading and adults correct, is also shown in white-crowned sparrows.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a></sup></figcaption>
+        </figure>
+      </section>
+
+      <section class="q" id="compass" aria-labelledby="compass-h" data-module="ep03-compass">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">03</p>
+        <h2 class="q__title" id="compass-h"><span class="q__iw">I wonder&hellip;</span> can a bird feel which way is north?</h2>
+        <div class="prose">
+          <p>Not the way a hiking compass does. In 1972 Wolfgang and Roswitha Wiltschko showed that European robins ignore the polarity of the field. They read the <em>inclination</em>, the angle the field lines make with the horizontal, and take &ldquo;poleward&rdquo; as the side where the field lines and gravity form the smaller angle.<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> Their 2019 review lists three odd properties: the compass is axial (poleward versus equatorward, not north versus south), it is tuned to the local field strength but can re-tune, and it needs short-wavelength light, working from ultraviolet to about 565&nbsp;nm green but failing under yellow and red.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup></p>
+          <p>Light-dependence points at chemistry. In 2000 Thorsten Ritz, Salih Adem and Klaus Schulten proposed that light creates pairs of radicals, molecules with unpaired electron spins, whose reaction yields depend on how the molecule is oriented in a field as weak as the Earth&rsquo;s. Ordered across the retina, those yields could paint a pattern over what the bird sees.<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup> The spins flip between singlet and triplet states; which product forms depends on the field direction relative to the molecule.<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup></p>
+          <p>A tell-tale test: radio-frequency fields should scramble such a sensor. In 2004 robins were disoriented by a broadband 0.1&ndash;10&nbsp;MHz field and by a 7&nbsp;MHz field, and with the 7&nbsp;MHz field the effect depended on its angle to the Earth&rsquo;s field: fine when parallel, disoriented at 24&deg; or 48&deg;.<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> In 2014, in fully double-blinded tests, robins in unscreened wooden huts on the Oldenburg campus could not use their magnetic compass; in grounded aluminium-screened huts, which cut noise from 50&nbsp;kHz to 5&nbsp;MHz by about two orders of magnitude, they could.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">Where the labs disagree</span> A purpose-built lab later found that strong narrow-band fields, including at the so-called Larmor frequency, did <em>not</em> disrupt robins, while weak broadband noise did.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup> That clashes with the frequency-specific effects reported in 2004.<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> Both are on the page because neither has settled it.</p>
+          <p>Which molecule? Birds&rsquo; eyes hold several cryptochromes. Jingjing Xu, Peter Hore, Henrik Mouritsen and colleagues showed that cryptochrome 4 from the night-migrating European robin is magnetically sensitive in a test tube, more so than CRY4 from chicken or pigeon, and traced the effect to a chain of four flavin&ndash;tryptophan radical pairs.<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup> The Wiltschkos&rsquo; 2019 review, written before that paper, favours cryptochrome 1a.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> Hore and Mouritsen&rsquo;s review calls the primary mechanism &ldquo;still unclear&rdquo; while naming radical pairs in cryptochrome the leading hypothesis.<sup class="fn"><a href="#ref-12"><span class="k-sr">source </span>12</a></sup></p>
+        </div>
+        <figure class="fig" id="fig-rp" data-claims="caption" aria-labelledby="fig-rp-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 2 of 3</p>
+            <h3 class="fig__title" id="fig-rp-h">What a field might look like to a bird</h3>
+          </div>
+          <div class="rp">
+            <canvas class="rp__eye" id="rp-eye" width="360" height="360" role="img" aria-label="A round view of what the bird sees, shaded by a toy radical-pair signal. The darkest band lines up with the field axis. The readout below describes it."></canvas>
+            <div class="rp__side">
+              <div class="ctrls ctrls--col">
+                <div class="ctrl"><label class="ctrl__l" for="rp-h">Bird faces (heading)</label><output class="k-data" id="rp-h-v" for="rp-h"></output><input type="range" id="rp-h" min="0" max="350" step="10" value="0"></div>
+                <div class="ctrl"><label class="ctrl__l" for="rp-i">Field-line dip (inclination)</label><output class="k-data" id="rp-i-v" for="rp-i"></output><input type="range" id="rp-i" min="0" max="90" step="5" value="65"></div>
+              </div>
+              <div class="fig__row">
+                <button class="k-btn" id="rp-flip" type="button" aria-pressed="false">Flip field polarity</button>
+                <button class="k-btn" id="rp-noise" type="button" aria-pressed="false">Add radio noise</button>
+              </div>
+              <p class="fig__verdict" id="rp-read" aria-live="polite"></p>
+            </div>
+          </div>
+          <figcaption class="fig__cap">Toy model, not a simulation of cryptochrome: each point of view gets a brightness of (1&nbsp;&minus;&nbsp;0.9&nbsp;cos&sup2;&alpha;)<sup>1.6</sup>, where &alpha; is the angle between that line of sight and the field axis. The cos&sup2; makes it axial, which is the inclination-compass property;<sup class="fn"><a href="#ref-5"><span class="k-sr">source </span>5</a></sup> the idea of a yield pattern over the visual field is from Ritz et al.;<sup class="fn"><a href="#ref-7"><span class="k-sr">source </span>7</a></sup> the noise button only illustrates the disruption reported by Engels et al.<sup class="fn"><a href="#ref-9"><span class="k-sr">source </span>9</a></sup></figcaption>
+        </figure>
+      </section>
+
+      <section class="q" id="map" aria-labelledby="map-h" data-module="ep03-map">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">04</p>
+        <h2 class="q__title" id="map-h"><span class="q__iw">I wonder&hellip;</span> does the sky have an invisible map?</h2>
+        <div class="prose">
+          <p>A compass tells you which way you face. To head home after being moved you also need a map: where am I? The Earth&rsquo;s field offers numbers that change with place. Its total intensity is roughly 25,000&ndash;65,000 nanotesla; inclination is the angle between the field and the horizontal; declination is the angle between magnetic north and true north. The field&rsquo;s best-fit dipole is tilted about 11&deg; from the spin axis.<sup class="fn"><a href="#ref-14"><span class="k-sr">source </span>14</a></sup></p>
+          <p>The Wiltschkos argue birds use the field two ways: its direction as a compass and, probably, its intensity as part of a navigational map, with inclination and possibly declination as further map components.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> The appeal of a <em>bicoordinate</em> map is simple geometry: two quantities whose contours cross give you a grid.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a><span aria-hidden="true">,</span><a href="#ref-19"><span class="k-sr">source </span>19</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">The catch the explorer shows</span> In a pure dipole, intensity and inclination both depend on magnetic latitude alone, so their contours run parallel and give you one coordinate, not two.<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup> In the tilted dipole below, declination varies with longitude as well, which is why the reed-warbler work below tests it as an east&ndash;west cue.<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> The real field is lumpier than any dipole; navigators use models like the World Magnetic Model, refreshed every five years (WMM2025 was released on 17 December 2024).<sup class="fn"><a href="#ref-15"><span class="k-sr">source </span>15</a></sup></p>
+        </div>
+        <figure class="fig" id="fig-field" data-claims="caption" aria-labelledby="fig-field-h">
+          <div class="fig__head">
+            <p class="k-eyebrow" data-claim="ui">Poke it <span aria-hidden="true">·</span> 3 of 3</p>
+            <h3 class="fig__title" id="fig-field-h">Read the field, then fake it</h3>
+          </div>
+          <fieldset class="seg" id="mf-layer">
+            <legend class="k-sr">Shade the map by</legend>
+            <label><input type="radio" name="mf-layer" value="I" checked><span>Inclination</span></label>
+            <label><input type="radio" name="mf-layer" value="F"><span>Intensity</span></label>
+            <label><input type="radio" name="mf-layer" value="D"><span>Declination</span></label>
+          </fieldset>
+          <canvas class="mf__map" id="mf-map" width="960" height="480" role="img" aria-label="World map grid in a plate carrée layout, shaded by the chosen field quantity in a simplified tilted-dipole model, with contour lines. An orange marker shows the bird. Tap or click to move it, or use the latitude and longitude sliders. Readouts follow below."></canvas>
+          <div class="ctrls">
+            <div class="ctrl"><label class="ctrl__l" for="mf-lat">Bird latitude</label><output class="k-data" id="mf-lat-v" for="mf-lat"></output><input type="range" id="mf-lat" min="-80" max="80" step="1" value="55"></div>
+            <div class="ctrl"><label class="ctrl__l" for="mf-lon">Bird longitude</label><output class="k-data" id="mf-lon-v" for="mf-lon"></output><input type="range" id="mf-lon" min="-180" max="180" step="1" value="21"></div>
+          </div>
+          <dl class="meter mf__meter" aria-hidden="true">
+            <div><dt>Intensity</dt><dd class="k-data" id="mf-F"></dd></div>
+            <div><dt>Inclination</dt><dd class="k-data" id="mf-I"></dd></div>
+            <div><dt>Declination</dt><dd class="k-data" id="mf-D"></dd></div>
+          </dl>
+          <fieldset class="seg" id="mf-coil">
+            <legend class="ctrl__l mf__legend">Magnetic coil around the bird</legend>
+            <label><input type="radio" name="mf-coil" value="off" checked><span>Off: real (model) field</span></label>
+            <label><input type="radio" name="mf-coil" value="zv"><span>Fake Zvenigorod&rsquo;s field</span></label>
+            <label><input type="radio" name="mf-coil" value="dec"><span>Turn declination only</span></label>
+          </fieldset>
+          <p class="fig__verdict" id="mf-read" aria-live="polite"></p>
+          <figcaption class="fig__cap"><b>Simplified model.</b> A centred dipole, equatorial field 31,200&nbsp;nT, intensity B<sub>0</sub>&radic;(1+3&nbsp;sin&sup2;&lambda;<sub>m</sub>), inclination tan&nbsp;I&nbsp;=&nbsp;2&nbsp;tan&nbsp;&lambda;<sub>m</sub>,<sup class="fn"><a href="#ref-16"><span class="k-sr">source </span>16</a></sup> tilted about 11&deg;<sup class="fn"><a href="#ref-14"><span class="k-sr">source </span>14</a></sup> with its pole placed in the Canadian Arctic at 80&deg;N 72&deg;W as an illustrative choice. Declination here is just the bearing to that pole. Real values come from IGRF or the WMM,<sup class="fn"><a href="#ref-15"><span class="k-sr">source </span>15</a></sup> so treat these numbers as shapes, not facts. Coil scenarios follow Kishkinev et al. 2015 (the Zvenigorod field)<sup class="fn"><a href="#ref-17"><span class="k-sr">source </span>17</a><span aria-hidden="true">,</span><a href="#ref-18"><span class="k-sr">source </span>18</a></sup> and Chernetsov et al. 2017 (an 8.5&deg; declination turn).<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> No coastlines: the map is a latitude&ndash;longitude grid with a few labelled places, so nothing loads from elsewhere.</figcaption>
+        </figure>
+      </section>
+
+      <section class="q" id="trick" aria-labelledby="trick-h" data-module="ep03-trick">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">05</p>
+        <h2 class="q__title" id="trick-h"><span class="q__iw">I wonder&hellip;</span> what happens if you trick a bird&rsquo;s map?</h2>
+        <div class="prose">
+          <p>You can move a bird without moving it. At Rybachy on the Courish Spit, Dmitry Kishkinev, Nikita Chernetsov, Henrik Mouritsen and colleagues built a magnetic coil system on the dune that reshapes the field around caged Eurasian reed warblers while leaving the sun, stars, landmarks and smells alone.<sup class="fn"><a href="#ref-18"><span class="k-sr">source </span>18</a></sup></p>
+          <p><b>The Zvenigorod trick.</b> Spring migrants that had been physically flown about 1,000&nbsp;km east to Zvenigorod re-oriented toward their breeding goal. When the coil instead gave birds on the dune the magnetic field of Zvenigorod, they shifted from their normal north-east heading to north-west, as if they had been moved.<sup class="fn"><a href="#ref-17"><span class="k-sr">source </span>17</a><span aria-hidden="true">,</span><a href="#ref-18"><span class="k-sr">source </span>18</a><span aria-hidden="true">,</span><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p><b>The declination trick.</b> In 2017 experienced autumn migrants got an 8.5&deg; change in declination with everything else unchanged, which corresponds to a virtual move to Scotland if, and only if, declination is part of their map. Adults changed heading by 151&deg;, from WSW to ESE, consistent with compensating. Juveniles oriented WSW at the capture site but became randomly oriented after the shift.<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> The authors suggest declination, combined with latitude cues, could give the east&ndash;west part of a bicoordinate map under clear skies, for experienced birds, in some parts of the globe.<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup></p>
+          <p><b>The extrapolation trick.</b> In 2021 reed warblers were exposed to magnetic values they could never have met, from beyond their natural range. They re-oriented toward their migratory corridor as if translocated, but only when all the natural magnetic cues were presented together, not when declination alone was changed.<sup class="fn"><a href="#ref-20"><span class="k-sr">source </span>20</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">Two results that pull apart</span> In 2017 a declination-only change was enough to re-orient adults;<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> in 2021, for an out-of-range virtual location, declination alone was not.<sup class="fn"><a href="#ref-20"><span class="k-sr">source </span>20</a></sup> They are different scenarios (an in-range east&ndash;west move versus extrapolation beyond experience), so they need not contradict, but together they say declination is not the whole story.</p>
+        </div>
+      </section>
+
+      <section class="q" id="unknown" aria-labelledby="unknown-h" data-module="ep03-unknown">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">06</p>
+        <h2 class="q__title" id="unknown-h"><span class="q__iw">I wonder&hellip;</span> what do scientists still not know?</h2>
+        <div class="prose">
+          <p>Henrik Mouritsen&rsquo;s 2018 review argues that any long-distance navigation task has three phases, that no single cue or mechanism gives pinpoint accuracy over thousands of kilometres, and that the brain must integrate many senses. It ends with twenty open mechanistic questions.<sup class="fn"><a href="#ref-21"><span class="k-sr">source </span>21</a></sup> A few of the live disputes:</p>
+          <ul class="open">
+            <li><b>Which receptor molecule?</b> CRY4 is magnetically sensitive in vitro;<sup class="fn"><a href="#ref-11"><span class="k-sr">source </span>11</a></sup> the Wiltschko review favours CRY1a.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> Not settled.</li>
+            <li><b>Is there a magnetite sensor for intensity?</b> The Wiltschkos place an intensity sense in magnetite-based receptors in the beak, wired through the trigeminal nerve.<sup class="fn"><a href="#ref-6"><span class="k-sr">source </span>6</a></sup> But iron-rich cells in the pigeon beak once thought to be those receptors turned out to be macrophages, and the authors call for a renewed search.<sup class="fn"><a href="#ref-13"><span class="k-sr">source </span>13</a></sup></li>
+            <li><b>Which radio frequencies matter?</b> Frequency-specific disruption<sup class="fn"><a href="#ref-8"><span class="k-sr">source </span>8</a></sup> versus broadband-only disruption.<sup class="fn"><a href="#ref-10"><span class="k-sr">source </span>10</a></sup></li>
+            <li><b>How big a role for declination?</b> Enough on its own in one test,<sup class="fn"><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> not enough in another.<sup class="fn"><a href="#ref-20"><span class="k-sr">source </span>20</a></sup></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="q q--end" id="end" aria-labelledby="end-h" data-module="ep03-end">
+        <h2 class="q__title" id="end-h">So, do they know where they&rsquo;re going?</h2>
+        <div class="prose">
+          <p>A first-year bird knows a heading, inherited and held on a compass that seems to run on light and chemistry.<sup class="fn"><a href="#ref-3"><span class="k-sr">source </span>3</a><span aria-hidden="true">,</span><a href="#ref-5"><span class="k-sr">source </span>5</a><span aria-hidden="true">,</span><a href="#ref-12"><span class="k-sr">source </span>12</a></sup> An adult appears to know more: when moved, for real or by a coil, it turns back toward the route it learned.<sup class="fn"><a href="#ref-4"><span class="k-sr">source </span>4</a><span aria-hidden="true">,</span><a href="#ref-17"><span class="k-sr">source </span>17</a><span aria-hidden="true">,</span><a href="#ref-19"><span class="k-sr">source </span>19</a></sup> Nobody has to hand it a map of the destination. A born-in direction, a learned sense of where the field says it is, and thousands of kilometres of repeated trips add up to a route no single bird designed.</p>
+          <p class="thesis thesis--end"><span class="k-eyebrow">Chapter thread</span> Local rules plus interaction produce global structure nobody designed. The ant doesn&rsquo;t know the nest; the bird doesn&rsquo;t know the destination as a place.</p>
+        </div>
+      </section>
+
+      <section class="back" id="methods" aria-labelledby="methods-h">
+        <h2 class="k-eyebrow" id="methods-h">How we know</h2>
+        <div class="prose">
+          <p>Every claim has a numbered footnote to a paper or page we opened while writing (abstracts at minimum, full text where open access), or an R mark. For this episode there was no separate research file: kaaro&rsquo;s brief named the lines of work, and we read the sources ourselves. <b>R</b> here means &ldquo;reported in a source we read, but we could not open the primary paper to confirm it&rdquo;: the Perdeck figures come via Thorup et al.&rsquo;s description, and the details of the 2015 Zvenigorod coil test come via the publisher&rsquo;s press release because the paper is paywalled.</p>
+          <p>Where labs disagree (which cryptochrome, magnetite or not, which radio frequencies, how much declination) the page shows both sides and says so. The magnetic explorer is a labelled toy dipole, not a geomagnetic model, and the starling map and the eye pattern are schematics. Nothing on this page loads anything from another site.</p>
+        </div>
+      </section>
+      <section class="back" id="sources" aria-labelledby="sources-h">
+        <h2 class="k-eyebrow" id="sources-h">Sources</h2>
+        <ol class="sources">
+          <li id="ref-1"><a href="https://doi.org/10.1016/j.cub.2016.09.014" rel="noopener">Hedenström A. et al. (2016) Annual 10-month aerial life phase in the common swift <i>Apus apus</i>. Current Biology 26:3066–3070. doi:10.1016/j.cub.2016.09.014</a></li>
+          <li id="ref-2"><a href="https://doi.org/10.1073/pnas.0909493107" rel="noopener">Egevang C. et al. (2010) Tracking of Arctic terns <i>Sterna paradisaea</i> reveals longest animal migration. PNAS 107:2078–2081. doi:10.1073/pnas.0909493107 (open access)</a></li>
+          <li id="ref-3"><a href="https://doi.org/10.1007/BF00172133" rel="noopener">Helbig A.J. (1991) Inheritance of migratory direction in a bird species: a cross-breeding experiment with SE- and SW-migrating blackcaps. Behavioral Ecology and Sociobiology 28:9–12. doi:10.1007/BF00172133</a></li>
+          <li id="ref-4"><a href="https://doi.org/10.1073/pnas.0704734104" rel="noopener">Thorup K. et al. (2007) Evidence for a navigational map stretching across the continental U.S. in a migratory songbird. PNAS 104:18115–18119. doi:10.1073/pnas.0704734104 (open access; also our source for the description of Perdeck 1958)</a></li>
+          <li id="ref-5"><a href="https://doi.org/10.1126/science.176.4030.62" rel="noopener">Wiltschko W. &amp; Wiltschko R. (1972) Magnetic compass of European robins. Science 176:62–64. doi:10.1126/science.176.4030.62</a></li>
+          <li id="ref-6"><a href="https://doi.org/10.1098/rsif.2019.0295" rel="noopener">Wiltschko R. &amp; Wiltschko W. (2019) Magnetoreception in birds. J. R. Soc. Interface 16:20190295. doi:10.1098/rsif.2019.0295 (review, open access)</a></li>
+          <li id="ref-7"><a href="https://doi.org/10.1016/S0006-3495(00)76629-X" rel="noopener">Ritz T., Adem S. &amp; Schulten K. (2000) A model for photoreceptor-based magnetoreception in birds. Biophysical Journal 78:707–718. doi:10.1016/S0006-3495(00)76629-X (open access)</a></li>
+          <li id="ref-8"><a href="https://doi.org/10.1038/nature02534" rel="noopener">Ritz T. et al. (2004) Resonance effects indicate a radical-pair mechanism for avian magnetic compass. Nature 429:177–180. doi:10.1038/nature02534</a></li>
+          <li id="ref-9"><a href="https://doi.org/10.1038/nature13290" rel="noopener">Engels S. et al. (2014) Anthropogenic electromagnetic noise disrupts magnetic compass orientation in a migratory bird. Nature 509:353–356. doi:10.1038/nature13290</a></li>
+          <li id="ref-10"><a href="https://doi.org/10.3389/fnbeh.2016.00055" rel="noopener">Schwarze S. et al. (2016) Weak broadband electromagnetic fields are more disruptive to magnetic compass orientation in a night-migratory songbird than strong narrow-band fields. Front. Behav. Neurosci. 10:55. doi:10.3389/fnbeh.2016.00055 (open access)</a></li>
+          <li id="ref-11"><a href="https://doi.org/10.1038/s41586-021-03618-9" rel="noopener">Xu J. et al. (2021) Magnetic sensitivity of cryptochrome 4 from a migratory songbird. Nature 594:535–540. doi:10.1038/s41586-021-03618-9</a></li>
+          <li id="ref-12"><a href="https://doi.org/10.1146/annurev-biophys-032116-094545" rel="noopener">Hore P.J. &amp; Mouritsen H. (2016) The radical-pair mechanism of magnetoreception. Annual Review of Biophysics 45:299–344. doi:10.1146/annurev-biophys-032116-094545 (review)</a></li>
+          <li id="ref-13"><a href="https://doi.org/10.1038/nature11046" rel="noopener">Treiber C.D. et al. (2012) Clusters of iron-rich cells in the upper beak of pigeons are macrophages not magnetosensitive neurons. Nature 484:367–370. doi:10.1038/nature11046</a></li>
+          <li id="ref-14"><a href="https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions" rel="noopener">NOAA NCEI, Geomagnetism frequently asked questions (field intensity range, declination and inclination definitions, dipole tilt)</a></li>
+          <li id="ref-15"><a href="https://www.ncei.noaa.gov/products/world-magnetic-model" rel="noopener">NOAA NCEI, The World Magnetic Model (WMM2025, released 17 December 2024, five-year update cycle)</a></li>
+          <li id="ref-16"><a href="https://en.wikipedia.org/wiki/Dipole_model_of_Earth%27s_magnetic_field" rel="noopener">Wikipedia, Dipole model of Earth&rsquo;s magnetic field (equations; equatorial field B<sub>0</sub> &asymp; 3.12&times;10<sup>&minus;5</sup>&nbsp;T). Tertiary source, used only for the textbook dipole formula.</a></li>
+          <li id="ref-17"><a href="https://doi.org/10.1016/j.cub.2015.08.012" rel="noopener">Kishkinev D. et al. (2015) Eurasian reed warblers compensate for virtual magnetic displacement. Current Biology 25:R822–R824. doi:10.1016/j.cub.2015.08.012 (paywalled; we could not open the paper itself)</a></li>
+          <li id="ref-18"><a href="https://phys.org/news/2015-10-magnetic-contraption-migrating-songbirds.html" rel="noopener">Cell Press press release via phys.org (5 October 2015), &ldquo;Magnetic contraption tricks migrating songbirds into changing direction&rdquo; (our source for the details of ref. 17)</a></li>
+          <li id="ref-19"><a href="https://doi.org/10.1016/j.cub.2017.07.024" rel="noopener">Chernetsov N. et al. (2017) Migratory Eurasian reed warblers can use magnetic declination to solve the longitude problem. Current Biology 27:2647–2651. doi:10.1016/j.cub.2017.07.024</a></li>
+          <li id="ref-20"><a href="https://doi.org/10.1016/j.cub.2021.01.051" rel="noopener">Kishkinev D. et al. (2021) Navigation by extrapolation of geomagnetic cues in a migratory songbird. Current Biology 31:1563–1569. doi:10.1016/j.cub.2021.01.051</a></li>
+          <li id="ref-21"><a href="https://doi.org/10.1038/s41586-018-0176-1" rel="noopener">Mouritsen H. (2018) Long-distance navigation and magnetoreception in migratory animals. Nature 558:50–59. doi:10.1038/s41586-018-0176-1 (review)</a></li>
+          <li id="ref-R" class="sources__r"><b>R</b> &mdash; From the research file, unverified. In this episode: a claim we read in a secondary source (Thorup et al. 2007 for Perdeck 1958, Ardea 46:1&ndash;37; the Cell Press release for Kishkinev et al. 2015) but could not check against the primary paper.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+  <footer class="foot">
+    <p class="k-mono"><a href="../">I wonder why</a> <span aria-hidden="true">·</span> episode 03 <span aria-hidden="true">·</span> by kaaro <span aria-hidden="true">·</span> <a href="https://github.com/karx/i-wonder-why">source</a></p>
+  </footer>
+</body>
+</html>

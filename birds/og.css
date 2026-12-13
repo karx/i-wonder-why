@@ -1,0 +1,8 @@
+.og h1{font-size:64px;line-height:1;max-width:820px}
+.og .d{max-width:700px}
+.arcs{position:absolute;right:64px;bottom:64px;width:260px;height:180px}
+.arcs i{position:absolute;left:0;right:0;top:0;height:100%;border:2px solid #3a3a14;border-bottom:0;border-radius:50% 50% 0 0/100% 100% 0 0}
+.arcs i:nth-child(2){top:34px;left:26px;right:26px;border-color:#00cccc}
+.arcs i:nth-child(3){top:68px;left:52px;right:52px;border-color:#ffaa00}
+.arcs i:nth-child(4){top:102px;left:78px;right:78px;border-color:#e8e000}
+.arcs b{position:absolute;width:22px;height:22px;background:#ff6600;top:22px;left:44px;transform:rotate(45deg)}

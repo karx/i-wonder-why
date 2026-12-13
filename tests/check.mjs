@@ -3,6 +3,7 @@
 // Usage: python3 -m http.server 8791 &   then   BASE=http://localhost:8791/ SHOTS=/tmp/shots node tests/check.mjs
 import { chromium, webkit, devices } from '../tools/node_modules/playwright/index.mjs';
 import { readFileSync, mkdirSync } from 'node:fs';
+import { claimsProblems } from './claims.mjs';
 const BASE = process.env.BASE || 'http://localhost:8791/';
 const SHOTS = process.env.SHOTS || '';
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
@@ -141,6 +142,8 @@ for (const R of RUNS) {
     // footnotes resolve
     const broken = await page.evaluate(() => [...document.querySelectorAll('.fn a')].filter(a => !document.querySelector(a.getAttribute('href'))).length);
     ok(tag, 'every footnote target exists', broken === 0, 'broken=' + broken);
+    const cp = await claimsProblems(page);
+    ok(tag, 'claims: every numeric claim cited or R-marked; section questions are questions', cp.length === 0, cp.slice(0, 6).join(' | '));
 
     if (SHOTS && motion === 'reduce') await shot(() => page.screenshot({ path: SHOTS + '/' + R.name + '-fullpage.png', fullPage: true, scale: 'css', type: 'png' }).catch(e => console.log('fullpage shot skipped: ' + e.message.split('\n')[0])));
     ok(tag, 'console clean (no errors/warnings, incl. CSP)', errors.length === 0, errors.slice(0, 3).join(' | '));

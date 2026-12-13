@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+  Episode template for "I wonder why". Read ../FRAMING.md first.
+
+  Framing rule 1: the hero question and every section question is a plain, friendly question
+  in everyday words, ending with "?". No jargon, no setup. Depth comes after the question.
+  Framing rule 2: every number, spec or claim gets a numbered footnote to a source, or an
+  R footnote ("from the research file, unverified"), or is removed. Conflicting figures are
+  both shown with a short note; never averaged or quietly reconciled.
+
+  Copy to ../<slug>/index.html, fix the relative paths if the depth changes, and add the
+  episode to the home page.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PLAIN QUESTION? · I wonder why, episode NN · kaaro</title>
+  <meta name="description" content="One or two plain sentences about what the episode answers.">
+  <meta property="og:title" content="I wonder… PLAIN QUESTION?">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/story.css">
+</head>
+<body>
+  <a class="k-skip" href="#story">Skip to the story</a>
+  <main id="story">
+    <article>
+      <header class="hero" id="top">
+        <p class="k-eyebrow hero__eyebrow">I wonder <span aria-hidden="true">·</span> Episode NN</p>
+        <h1 class="hero__title">PLAIN QUESTION?</h1>
+        <p class="hero__dek">A short, plain dek. Save the technical detail for the sections.</p>
+        <p class="hero__byline k-mono">by <a href="https://github.com/karx">kaaro</a></p>
+      </header>
+
+      <section class="q" id="q1" aria-labelledby="q1-h">
+        <p class="q__num k-mono" data-claim="ui" aria-hidden="true">01</p>
+        <h2 class="q__title" id="q1-h"><span class="q__iw">I wonder&hellip;</span> plain section question?</h2>
+        <div class="prose">
+          <p>The expert answer starts here. A sourced number gets a numbered footnote.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></p>
+          <p>A number only in the research file gets R.<sup class="fn"><a href="#ref-R"><span class="k-sr">source </span>R</a></sup></p>
+          <p class="aside"><span class="k-eyebrow">Two figures that don&rsquo;t agree</span> Source A says X; source B says Y. Say why they may differ, and don&rsquo;t pick one silently.</p>
+        </div>
+
+        <!-- An interactive: mark the figure so its readouts are covered by the caption's citation. -->
+        <figure class="fig" data-claims="caption" aria-labelledby="fig1-h">
+          <h3 class="fig__title" id="fig1-h">Interactive title</h3>
+          <figcaption class="fig__cap">What it shows, and where the inputs come from.<sup class="fn"><a href="#ref-1"><span class="k-sr">source </span>1</a></sup></figcaption>
+        </figure>
+      </section>
+
+      <section class="back" id="methods" aria-labelledby="methods-h">
+        <h2 class="k-eyebrow" id="methods-h">How we know</h2>
+        <div class="prose"><p>Explain definitions, the R mark, and any conflicts shown on the page.</p></div>
+      </section>
+      <section class="back" id="sources" aria-labelledby="sources-h">
+        <h2 class="k-eyebrow" id="sources-h">Sources</h2>
+        <ol class="sources">
+          <li id="ref-1"><a href="https://example.org/" rel="noopener">Source title</a></li>
+          <li id="ref-R" class="sources__r"><b>R</b> &mdash; the research file. From the research file, unverified.</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

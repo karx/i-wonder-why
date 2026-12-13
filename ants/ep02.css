@@ -1,0 +1,69 @@
+/* Episode 02 · ants. Episode-scoped additions to story.css; kaaro grammar. */
+.ep02 .ep02__q { font-size: clamp(36px, 6.4vw, 84px); max-width: 17ch; }
+.ep02__pillars { position: absolute; right: var(--k-s5); top: var(--k-s16); display: flex; align-items: flex-end; gap: 10px; height: 120px; }
+.ep02__pillars span { width: 14px; background: var(--k-data); border: 1px solid #000; }
+.ep02__pillars span:nth-child(1) { height: 40%; } .ep02__pillars span:nth-child(2) { height: 85%; } .ep02__pillars span:nth-child(3) { height: 55%; }
+.ep02__pillars span:nth-child(4) { height: 100%; background: var(--k-accent); } .ep02__pillars span:nth-child(5) { height: 62%; } .ep02__pillars span:nth-child(6) { height: 90%; } .ep02__pillars span:nth-child(7) { height: 35%; }
+@media (max-width: 900px) { .ep02__pillars { display: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .ep02__pillars span { transform-origin: 50% 100%; animation: ep02-grow 900ms var(--k-ease-out) both; }
+  .ep02__pillars span:nth-child(2n) { animation-delay: 160ms; } .ep02__pillars span:nth-child(3n) { animation-delay: 320ms; }
+  @keyframes ep02-grow { from { transform: scaleY(0.05); } to { transform: none; } }
+}
+.thesis { margin-top: var(--k-s8); max-width: 60ch; border: 1px solid var(--k-select); padding: var(--k-s4) var(--k-s5); background: var(--k-panel); }
+.thesis p { margin-top: var(--k-s2); font: 400 var(--k-fs-lg)/1.55 var(--k-serif); }
+.thesis strong { color: #f2f2dc; }
+.ep02 .tldr { margin-top: var(--k-s5); }
+.chapter { margin: var(--k-s8) 0 0; max-width: var(--k-measure); border-left: 2px solid var(--k-select); padding-left: var(--k-s4); }
+.chapter p { margin-top: var(--k-s2); font: 400 var(--k-fs-lg)/1.6 var(--k-serif); }
+@media (min-width: 1100px) { .chapter { margin-left: 120px; } }
+
+/* loop */
+.loop { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--k-s5); align-items: start; }
+@media (max-width: 760px) { .loop { grid-template-columns: 1fr; } }
+.loop__svg { width: 100%; height: auto; background: #000; border: 1px solid var(--k-border); }
+.loop__arc { fill: none; stroke: var(--k-border-strong); stroke-width: 2; }
+.loop__ah { fill: var(--k-border-strong); }
+.loop__neg { stroke: var(--k-err); stroke-width: 2; stroke-dasharray: 4 4; }
+.loop__n rect { fill: var(--k-card); stroke: var(--k-border-strong); }
+.loop__n text { font: 600 13px var(--k-font); fill: var(--k-body); text-anchor: middle; }
+.loop__n.on rect { stroke: var(--k-select); stroke-width: 2; }
+.loop__n.on text { fill: var(--k-select); }
+.loop__n--neg rect { stroke: var(--k-err); stroke-dasharray: 4 3; }
+.loop__side { display: grid; gap: var(--k-s4); }
+.loop__list { margin: 0; padding-left: 1.4em; display: grid; gap: var(--k-s2); font: 400 var(--k-fs-md)/1.5 var(--k-sans); }
+.loop__list li.on { color: var(--k-select); }
+
+/* sim */
+.sim__stage { border: 1px solid var(--k-border); background: #000; }
+.sim__cv { width: 100%; height: auto; aspect-ratio: 96 / 64; image-rendering: pixelated; touch-action: pan-y; }
+.sim__meter { grid-template-columns: repeat(3, 1fr); }
+.sim__btns .k-btn { flex: 1 1 auto; }
+
+/* ruler */
+.ruler td:last-child { width: 45%; }
+.ruler__bar { display: block; height: 10px; background: var(--k-data); width: calc(var(--mm, 0) / 15 * 100%); }
+.ruler__bar--dim { background: var(--k-border-strong); }
+
+/* tug */
+.tug__cv { width: 100%; height: auto; background: #000; border: 1px solid var(--k-border); }
+
+/* mound */
+.mound { width: 100%; height: auto; background: #000; border: 1px solid var(--k-border); }
+.mound__ground { stroke: var(--k-border-strong); stroke-width: 2; }
+.mound__body { fill: #1a1400; stroke: var(--k-label); stroke-width: 2; }
+.mound__flute, .mound__chim { fill: none; stroke: #3a3a14; stroke-width: 14; }
+.mound__flow { fill: none; stroke: var(--k-select); stroke-width: 3; stroke-dasharray: 10 8; }
+.mound__nest { fill: #2a2000; stroke: var(--k-label); }
+.mound__t { font: 600 12px var(--k-font); fill: var(--k-body); text-anchor: middle; }
+.mound__sun { fill: var(--k-data); }
+.mound[data-time="night"] .mound__sun { fill: var(--k-dim-text); }
+.mound[data-time="night"] .mound__body { fill: #0b0a12; }
+@media (prefers-reduced-motion: no-preference) {
+  .mound__flow { animation: ep02-flow 1.2s linear infinite; }
+  .mound[data-time="night"] .mound__flow { animation-direction: reverse; }
+  @keyframes ep02-flow { to { stroke-dashoffset: -36; } }
+}
+/* static direction cue for reduced motion: arrow markers via dash pattern offset */
+.mound[data-time="day"] .mound__flow { stroke: var(--k-accent); }
+.sim__btns #sim-play[aria-pressed="true"] { background: var(--k-card); color: var(--k-select); border-color: var(--k-select); }

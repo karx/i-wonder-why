@@ -9,6 +9,7 @@ Each episode starts from one plain "I wonder…" question, answers it with numbe
 | # | Question | Status |
 | --- | --- | --- |
 | 01 | [Who owns the world's ports?](ports/) | Published |
+| 02 | [Why does the ant seem to know the shape of the colony it's building?](ants/) | In review |
 
 ## Framing rules
 
